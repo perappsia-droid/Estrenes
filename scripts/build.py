@@ -1,32 +1,62 @@
+import datetime
 import json
+import os
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
-data = json.loads(Path("data/estrenos.json").read_text(encoding="utf-8"))
+API_KEY = os.environ["TMDB_API_KEY"]
+BASE = "https://api.themoviedb.org/3"
 
-def fmt_item(item):
-    media = f" — **{item['media']:.1f}**" if item.get("media") is not None else " — `s/d`"
-    return f"{item['titulo']} ({item['plataforma']}){media}"
+PROVIDERS = {
+    "Netflix": 8,
+    "Movistar Plus+": 149,
+    "Disney+": 337,
+    "Prime Video": 119,
+}
 
-series_html = "<br>".join(fmt_item(x) for x in data["series"]) or "—"
-cine_html = "<br>".join(fmt_item(x) for x in data["cine"]) or "—"
+today = datetime.date.today()
+monday = today - datetime.timedelta(days=today.weekday())
+sunday = monday + datetime.timedelta(days=6)
 
-ranked = sorted(
-    [x for x in (data["series"] + data["cine"]) if x.get("media") is not None],
-    key=lambda x: x["media"],
-    reverse=True,
+
+def fetch_json(path, params):
+    q = urllib.parse.urlencode({"api_key": API_KEY, "language": "es-ES", **params})
+    with urllib.request.urlopen(f"{BASE}{path}?{q}", timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def collect(media_type, date_from_key, date_to_key, without_genres):
+    items = []
+    for name, pid in PROVIDERS.items():
+        data = fetch_json(
+            f"/discover/{media_type}",
+            {
+                "watch_region": "ES",
+                "with_watch_providers": str(pid),
+                "with_watch_monetization_types": "flatrate",
+                date_from_key: monday.isoformat(),
+                date_to_key: sunday.isoformat(),
+                "without_genres": without_genres,
+                "sort_by": "popularity.desc",
+            },
+        )
+        for row in data.get("results", [])[:8]:
+            title = row.get("name") if media_type == "tv" else row.get("title")
+            if title:
+                items.append({"titulo": title, "plataforma": name, "media": None})
+    return items
+
+
+payload = {
+    "semana": f"{monday.isoformat()} a {sunday.isoformat()}",
+    "series": collect("tv", "first_air_date.gte", "first_air_date.lte", "99,10762"),
+    "cine": collect("movie", "primary_release_date.gte", "primary_release_date.lte", "99,10751"),
+}
+
+Path("data").mkdir(exist_ok=True)
+Path("data/estrenos.json").write_text(
+    json.dumps(payload, ensure_ascii=False, indent=2),
+    encoding="utf-8",
 )
-top_html = " · ".join(f"{i+1}. {x['titulo']} **{x['media']:.1f}**" for i, x in enumerate(ranked)) or "Sin notas verificadas"
-
-bloque = f"""<!-- AUTO:START -->
-<h3>Estrenos ({data['semana']})</h3>
-<table>
-  <thead><tr><th>Series</th><th>Cine</th></tr></thead>
-  <tbody><tr><td>{series_html}</td><td>{cine_html}</td></tr></tbody>
-</table>
-<p><strong>Top:</strong> {top_html}</p>
-<!-- AUTO:END -->"""
-
-index_path = Path("index.html")
-html = index_path.read_text(encoding="utf-8")
-start, end = html.index("<!-- AUTO:START -->"), html.index("<!-- AUTO:END -->") + len("<!-- AUTO:END -->")
-index_path.write_text(html[:start] + bloque + html[end:], encoding="utf-8")
+print(f"OK: {len(payload['series'])} series i {len(payload['cine'])} cine")
