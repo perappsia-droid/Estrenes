@@ -1,0 +1,19 @@
+{
+  "semana": "2026-12-14 a 2026-12-20",
+  "series": [
+    {
+      "titulo": "Blue Lights T4",
+      "plataforma": "Movistar Plus+",
+      "notas": { "rt": 89 },
+      "media": 8.9
+    }
+  ],
+  "cine": [
+    {
+      "titulo": "Ray Gunn",
+      "plataforma": "Netflix",
+      "notas": {},
+      "media": null
+    }
+  ]
+}
