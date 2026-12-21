@@ -1,0 +1,875 @@
+```html
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estrenos Semanales · Series y Cine</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            cinema: {
+              bg: '#090b10',
+              surface: '#11141c',
+              card: '#161b26',
+              border: '#232a3b',
+              hover: '#1d2433'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #090b10;
+      color: #e5e7eb;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    /* Scrollbar sutil */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #090b10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #232a3b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+    .glass-header {
+      background: rgba(9, 11, 16, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .item-row {
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+    .item-row:hover {
+      background-color: #1d2433;
+      border-color: #334155;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-amber-500/30 selection:text-amber-200">
+
+  <!-- Cabecera fija compacta -->
+  <header class="glass-header sticky top-0 z-30 border-b border-cinema-border">
+    <div class="max-w-7xl mx-auto px-3 sm:px-5 py-3">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5">
+        <!-- Título y subtítulo -->
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-white flex items-center gap-2">
+              <span class="inline-flex h-6 w-6 items-center justify-center rounded-md bg-gradient-to-br from-amber-400 to-orange-600 text-black text-xs font-black">🎬</span>
+              Estrenos Semanales · Series y Cine
+            </h1>
+            <p class="text-[11px] text-slate-400 leading-tight mt-0.5">
+              Ficción en Netflix, Movistar Plus+, Disney+ y Prime Video · Sin documentales ni infantiles
+            </p>
+          </div>
+          <button id="btnReset" title="Restaurar datos originales" class="md:hidden text-[11px] px-2.5 py-1.5 rounded-lg bg-cinema-card border border-cinema-border text-slate-300 hover:text-white hover:border-slate-500 transition">
+            Restaurar
+          </button>
+        </div>
+
+        <!-- Navegación por pestañas / periodos -->
+        <nav class="flex items-center gap-1 bg-cinema-surface p-1 rounded-xl border border-cinema-border overflow-x-auto">
+          <button data-tab="semana" class="tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold transition">
+            Semana actual (14–20 Dic)
+          </button>
+          <button data-tab="noviembre" class="tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold transition">
+            Noviembre 2026
+          </button>
+          <button data-tab="ranking" class="tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold transition">
+            Ranking y Resumen
+          </button>
+        </nav>
+      </div>
+
+      <!-- Barra de filtros compacta -->
+      <div id="filtersBar" class="mt-2.5 flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-cinema-border/70">
+        <!-- Filtros por plataforma -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button data-platform="Todas" class="plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition">Todas</button>
+          <button data-platform="Netflix" class="plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition">Netflix</button>
+          <button data-platform="Movistar Plus+" class="plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition">Movistar Plus+</button>
+          <button data-platform="Disney+" class="plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition">Disney+</button>
+          <button data-platform="Prime Video" class="plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition">Prime Video</button>
+        </div>
+
+        <!-- Búsqueda, Solo con nota y Restaurar -->
+        <div class="flex items-center gap-2 w-full sm:w-auto">
+          <button id="btnOnlyRated" class="whitespace-nowrap px-2.5 py-1 rounded-lg text-[11px] font-semibold border border-cinema-border bg-cinema-card text-slate-300 hover:border-amber-500/60 transition flex items-center gap-1.5">
+            <span id="dotOnlyRated" class="h-1.5 w-1.5 rounded-full bg-slate-500"></span>
+            Solo con nota
+          </button>
+          <div class="relative flex-1 sm:w-52">
+            <svg class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+            </svg>
+            <input id="searchInput" type="text" placeholder="Buscar título..." class="w-full pl-8 pr-7 py-1 rounded-lg text-xs bg-cinema-surface border border-cinema-border text-white placeholder-slate-500 focus:outline-none focus:border-amber-500/70 focus:ring-1 focus:ring-amber-500/40" />
+            <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-xs">&times;</button>
+          </div>
+          <button id="btnResetDesktop" title="Restaurar datos originales" class="hidden md:inline-flex text-[11px] px-2.5 py-1 rounded-lg bg-cinema-card border border-cinema-border text-slate-400 hover:text-white hover:border-slate-500 transition">
+            Restaurar
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenedor principal -->
+  <main class="max-w-7xl mx-auto px-3 sm:px-5 py-4">
+    <!-- Vista de Listado (Series izquierda / Cine derecha) -->
+    <section id="viewListings" class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+      <!-- Columna Series -->
+      <div class="bg-cinema-surface border border-cinema-border rounded-2xl overflow-hidden shadow-lg shadow-black/20">
+        <div class="flex items-center justify-between px-3.5 py-2.5 border-b border-cinema-border bg-cinema-card/70">
+          <div class="flex items-center gap-2">
+            <span class="text-sm">📺</span>
+            <h2 class="text-sm font-bold text-white tracking-wide uppercase">Series</h2>
+          </div>
+          <span id="seriesCount" class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-slate-300">0</span>
+        </div>
+        <div id="seriesContainer" class="p-2.5 space-y-3"></div>
+      </div>
+
+      <!-- Columna Cine -->
+      <div class="bg-cinema-surface border border-cinema-border rounded-2xl overflow-hidden shadow-lg shadow-black/20">
+        <div class="flex items-center justify-between px-3.5 py-2.5 border-b border-cinema-border bg-cinema-card/70">
+          <div class="flex items-center gap-2">
+            <span class="text-sm">🍿</span>
+            <h2 class="text-sm font-bold text-white tracking-wide uppercase">Cine</h2>
+          </div>
+          <span id="moviesCount" class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-slate-300">0</span>
+        </div>
+        <div id="moviesContainer" class="p-2.5 space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- Vista Ranking y Resumen -->
+    <section id="viewRanking" class="hidden space-y-4">
+      <!-- Tarjetas resumen -->
+      <div id="summaryCards" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+        <!-- Ranking General -->
+        <div class="lg:col-span-7 bg-cinema-surface border border-cinema-border rounded-2xl overflow-hidden shadow-lg shadow-black/20">
+          <div class="flex items-center justify-between px-4 py-3 border-b border-cinema-border bg-cinema-card/70">
+            <div class="flex items-center gap-2">
+              <span class="text-sm">🏆</span>
+              <h2 class="text-sm font-bold text-white uppercase tracking-wide">Top Mejor Valoradas (General)</h2>
+            </div>
+            <span id="rankedTotalBadge" class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">0 con nota</span>
+          </div>
+          <div id="globalRankingContainer" class="p-3 space-y-1.5"></div>
+        </div>
+
+        <!-- Ranking por plataforma -->
+        <div class="lg:col-span-5 bg-cinema-surface border border-cinema-border rounded-2xl overflow-hidden shadow-lg shadow-black/20">
+          <div class="flex items-center justify-between px-4 py-3 border-b border-cinema-border bg-cinema-card/70">
+            <div class="flex items-center gap-2">
+              <span class="text-sm">📊</span>
+              <h2 class="text-sm font-bold text-white uppercase tracking-wide">Mejor Valoradas por Plataforma</h2>
+            </div>
+          </div>
+          <div id="platformRankingContainer" class="p-3 space-y-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nota al pie -->
+    <footer class="mt-6 pb-4 text-center text-[11px] text-slate-500">
+      Haz clic en cualquier título para añadir o editar sus puntuaciones de <strong class="text-slate-400">IMDb</strong>, <strong class="text-slate-400">Rotten Tomatoes</strong> y <strong class="text-slate-400">Metacritic</strong>. La media sobre 10 se recalcula al instante y se guarda en tu navegador (<code class="text-slate-400">localStorage</code>).
+    </footer>
+  </main>
+
+  <!-- Modal de Edición de Notas -->
+  <div id="editModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-md bg-cinema-surface border border-cinema-border rounded-2xl shadow-2xl overflow-hidden">
+      <div class="px-4 py-3 border-b border-cinema-border bg-cinema-card flex items-start justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2 mb-1">
+            <span id="modalPlatformBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full"></span>
+            <span id="modalMetaBadge" class="text-[10px] font-medium text-slate-400"></span>
+          </div>
+          <h3 id="modalTitle" class="text-sm sm:text-base font-bold text-white leading-snug"></h3>
+        </div>
+        <button id="closeModal" class="text-slate-400 hover:text-white p-1 rounded-lg hover:bg-slate-800 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="editForm" class="p-4 space-y-3.5">
+        <div class="grid grid-cols-3 gap-2.5">
+          <div>
+            <label for="inputImdb" class="block text-[11px] font-semibold text-slate-300 mb-1">IMDb <span class="text-slate-500">(/10)</span></label>
+            <input id="inputImdb" type="number" step="0.1" min="0" max="10" placeholder="ej. 7.8" class="w-full px-2.5 py-1.5 rounded-lg text-xs bg-cinema-bg border border-cinema-border text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/40" />
+          </div>
+          <div>
+            <label for="inputRt" class="block text-[11px] font-semibold text-slate-300 mb-1">RT <span class="text-slate-500">(%)</span></label>
+            <input id="inputRt" type="number" step="1" min="0" max="100" placeholder="ej. 89" class="w-full px-2.5 py-1.5 rounded-lg text-xs bg-cinema-bg border border-cinema-border text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/40" />
+          </div>
+          <div>
+            <label for="inputMc" class="block text-[11px] font-semibold text-slate-300 mb-1">Metacritic <span class="text-slate-500">(/100)</span></label>
+            <input id="inputMc" type="number" step="1" min="0" max="100" placeholder="ej. 74" class="w-full px-2.5 py-1.5 rounded-lg text-xs bg-cinema-bg border border-cinema-border text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/40" />
+          </div>
+        </div>
+
+        <div>
+          <label for="inputNote" class="block text-[11px] font-semibold text-slate-300 mb-1">Comentario / detalle breve</label>
+          <input id="inputNote" type="text" placeholder="ej. Telegraph 5/5 · Times 4/5" class="w-full px-2.5 py-1.5 rounded-lg text-xs bg-cinema-bg border border-cinema-border text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/40" />
+        </div>
+
+        <!-- Vista previa de la media -->
+        <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-cinema-bg border border-cinema-border">
+          <span class="text-xs text-slate-400">Media calculada (/10):</span>
+          <span id="modalPreviewAvg" class="text-base font-extrabold text-amber-400">s/d</span>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 pt-1">
+          <button type="button" id="btnClearScores" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-400 hover:bg-rose-500/10 border border-transparent hover:border-rose-500/30 transition">
+            Limpiar notas
+          </button>
+          <div class="flex items-center gap-2">
+            <button type="button" id="cancelModal" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 bg-cinema-card border border-cinema-border hover:text-white transition">
+              Cancelar
+            </button>
+            <button type="submit" class="px-4 py-1.5 rounded-lg text-xs font-bold text-black bg-amber-400 hover:bg-amber-300 transition shadow-sm">
+              Guardar
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast de confirmación -->
+  <div id="toast" class="hidden fixed bottom-4 right-4 z-50 px-3.5 py-2 rounded-xl bg-emerald-600/95 text-white text-xs font-semibold shadow-xl border border-emerald-400/30">
+    Cambios guardados
+  </div>
+
+  <script>
+    // ==============================
+    // Datos iniciales exactos
+    // ==============================
+    const STORAGE_KEY = 'estrenos_semanales_data_v1';
+    const PLATFORMS = ['Netflix', 'Movistar Plus+', 'Disney+', 'Prime Video'];
+
+    const PLATFORM_STYLES = {
+      'Netflix': {
+        badge: 'bg-red-600/20 text-red-400 border border-red-500/40',
+        headerBar: 'border-l-2 border-l-red-500',
+        dot: 'bg-red-500',
+        activeBtn: 'bg-red-600 text-white border-red-500'
+      },
+      'Movistar Plus+': {
+        badge: 'bg-sky-600/20 text-sky-400 border border-sky-500/40',
+        headerBar: 'border-l-2 border-l-sky-400',
+        dot: 'bg-sky-400',
+        activeBtn: 'bg-sky-600 text-white border-sky-400'
+      },
+      'Disney+': {
+        badge: 'bg-indigo-600/25 text-indigo-300 border border-indigo-500/40',
+        headerBar: 'border-l-2 border-l-indigo-400',
+        dot: 'bg-indigo-400',
+        activeBtn: 'bg-indigo-600 text-white border-indigo-400'
+      },
+      'Prime Video': {
+        badge: 'bg-cyan-600/20 text-cyan-300 border border-cyan-500/40',
+        headerBar: 'border-l-2 border-l-cyan-400',
+        dot: 'bg-cyan-400',
+        activeBtn: 'bg-cyan-600 text-white border-cyan-400'
+      }
+    };
+
+    const DEFAULT_DATA = [
+      // === SEMANA ACTUAL (14–20 Dic 2026) · SERIES ===
+      { id: 'w-s-1', period: 'semana', type: 'serie', platform: 'Netflix', title: 'Las chicas de Valley High', tag: 'T1', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-s-2', period: 'semana', type: 'serie', platform: 'Netflix', title: 'Volver a florecer', tag: 'T2', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-s-3', period: 'semana', type: 'serie', platform: 'Netflix', title: 'Tierra desacostumbrada', tag: 'Miniserie', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-s-4', period: 'semana', type: 'serie', platform: 'Netflix', title: 'Sinfonía en azul', tag: 'T4 Final', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-s-5', period: 'semana', type: 'serie', platform: 'Netflix', title: 'La buena vida', tag: 'T1', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-s-6', period: 'semana', type: 'serie', platform: 'Netflix', title: 'El rastro del estafador', tag: 'T1', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-s-7', period: 'semana', type: 'serie', platform: 'Movistar Plus+', title: 'Blue Lights', tag: 'T4', imdb: null, rt: 89, mc: null, note: 'Telegraph 5/5 · Times 4/5' },
+      { id: 'w-s-8', period: 'semana', type: 'serie', platform: 'Movistar Plus+', title: 'Ludwig', tag: 'T2 Especial Navidad', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-s-9', period: 'semana', type: 'serie', platform: 'Disney+', title: 'La isla misteriosa', tag: 'T1', imdb: null, rt: null, mc: null, note: '' },
+
+      // === SEMANA ACTUAL (14–20 Dic 2026) · CINE ===
+      { id: 'w-c-1', period: 'semana', type: 'cine', platform: 'Netflix', title: 'Dulce destino', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-c-2', period: 'semana', type: 'cine', platform: 'Netflix', title: 'Los devotos', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-c-3', period: 'semana', type: 'cine', platform: 'Netflix', title: 'Ray Gunn', tag: '', imdb: null, rt: null, mc: null, note: 'Animación sci-fi de Brad Bird' },
+      { id: 'w-c-4', period: 'semana', type: 'cine', platform: 'Netflix', title: 'Felicidades', tag: '', imdb: null, rt: null, mc: null, note: 'Comedia de Álex de la Iglesia' },
+      { id: 'w-c-5', period: 'semana', type: 'cine', platform: 'Movistar Plus+', title: 'Saint-Exupéry', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-c-6', period: 'semana', type: 'cine', platform: 'Movistar Plus+', title: 'En mar abierto', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-c-7', period: 'semana', type: 'cine', platform: 'Movistar Plus+', title: 'Hangar rojo', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'w-c-8', period: 'semana', type: 'cine', platform: 'Prime Video', title: 'Territorio salvaje', tag: '', imdb: null, rt: null, mc: null, note: 'Thriller con Russell Crowe' },
+      { id: 'w-c-9', period: 'semana', type: 'cine', platform: 'Prime Video', title: 'Érase una vez mi madre', tag: '', imdb: null, rt: null, mc: null, note: 'Drama francés' },
+
+      // === NOVIEMBRE 2026 · SERIES ===
+      { id: 'n-s-1', period: 'noviembre', type: 'serie', platform: 'Netflix', title: 'Palomas negras T2', tag: '', imdb: 7.2, rt: 90, mc: null, note: '' },
+      { id: 'n-s-2', period: 'noviembre', type: 'serie', platform: 'Netflix', title: 'Bass X Machina', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-3', period: 'noviembre', type: 'serie', platform: 'Netflix', title: 'Palacio', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-4', period: 'noviembre', type: 'serie', platform: 'Netflix', title: 'El cuerpo', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-5', period: 'noviembre', type: 'serie', platform: 'Netflix', title: 'La ley de Alicia', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-6', period: 'noviembre', type: 'serie', platform: 'Netflix', title: 'El claroscuro', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-7', period: 'noviembre', type: 'serie', platform: 'Netflix', title: 'Fool Night', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-8', period: 'noviembre', type: 'serie', platform: 'Netflix', title: 'Las esposas cazadoras T2', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-9', period: 'noviembre', type: 'serie', platform: 'Movistar Plus+', title: 'American Hostage', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-10', period: 'noviembre', type: 'serie', platform: 'Movistar Plus+', title: 'Objetivo: Apolo T2', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-11', period: 'noviembre', type: 'serie', platform: 'Disney+', title: 'Percy Jackson y los dioses del Olimpo T3', tag: '', imdb: null, rt: 100, mc: null, note: '' },
+      { id: 'n-s-12', period: 'noviembre', type: 'serie', platform: 'Disney+', title: 'La emperatriz divorciada', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-13', period: 'noviembre', type: 'serie', platform: 'Disney+', title: 'Todas las de la ley T2', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-14', period: 'noviembre', type: 'serie', platform: 'Disney+', title: 'Somos así', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-15', period: 'noviembre', type: 'serie', platform: 'Disney+', title: 'Rivales T2 parte 2', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-16', period: 'noviembre', type: 'serie', platform: 'Prime Video', title: 'Blade Runner 2099', tag: '', imdb: 5.5, rt: 70, mc: 65, note: '' },
+      { id: 'n-s-17', period: 'noviembre', type: 'serie', platform: 'Prime Video', title: 'El más grande', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-18', period: 'noviembre', type: 'serie', platform: 'Prime Video', title: 'Campus Drivers', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-s-19', period: 'noviembre', type: 'serie', platform: 'Prime Video', title: 'El señor de los anillos: Los anillos de poder T3', tag: '', imdb: null, rt: null, mc: null, note: '' },
+
+      // === NOVIEMBRE 2026 · CINE ===
+      { id: 'n-c-1', period: 'noviembre', type: 'cine', platform: 'Movistar Plus+', title: "The Carpenter's Son", tag: '', imdb: null, rt: 30, mc: 40, note: '' },
+      { id: 'n-c-2', period: 'noviembre', type: 'cine', platform: 'Movistar Plus+', title: 'La plaga', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-3', period: 'noviembre', type: 'cine', platform: 'Movistar Plus+', title: 'Flush', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-4', period: 'noviembre', type: 'cine', platform: 'Movistar Plus+', title: 'Día de caza', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-5', period: 'noviembre', type: 'cine', platform: 'Movistar Plus+', title: 'Zona cero', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-6', period: 'noviembre', type: 'cine', platform: 'Movistar Plus+', title: 'El asesino con ojos de corazón', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-7', period: 'noviembre', type: 'cine', platform: 'Movistar Plus+', title: 'Alter ego', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-8', period: 'noviembre', type: 'cine', platform: 'Movistar Plus+', title: 'Agallas', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-9', period: 'noviembre', type: 'cine', platform: 'Disney+', title: 'Cuando el mundo se detiene', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-10', period: 'noviembre', type: 'cine', platform: 'Netflix', title: 'La razón de estar contigo: Una Navidad perfecta', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-11', period: 'noviembre', type: 'cine', platform: 'Netflix', title: 'Un amor imposible', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-12', period: 'noviembre', type: 'cine', platform: 'Netflix', title: 'Un buen abogado', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-13', period: 'noviembre', type: 'cine', platform: 'Netflix', title: 'Góspel de Navidad', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-14', period: 'noviembre', type: 'cine', platform: 'Netflix', title: 'Hombres de acero', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-15', period: 'noviembre', type: 'cine', platform: 'Netflix', title: 'Fragmentos', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-16', period: 'noviembre', type: 'cine', platform: 'Prime Video', title: 'Madden', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-17', period: 'noviembre', type: 'cine', platform: 'Prime Video', title: 'Perfectos mentirosos', tag: '', imdb: null, rt: null, mc: null, note: '' },
+      { id: 'n-c-18', period: 'noviembre', type: 'cine', platform: 'Prime Video', title: 'La mangosta', tag: '', imdb: null, rt: null, mc: null, note: '' }
+    ];
+
+    // Estado de la aplicación
+    let state = {
+      data: loadData(),
+      tab: 'semana',        // 'semana' | 'noviembre' | 'ranking'
+      platform: 'Todas',    // 'Todas' | 'Netflix' | 'Movistar Plus+' | 'Disney+' | 'Prime Video'
+      onlyRated: false,
+      search: '',
+      editingId: null
+    };
+
+    function loadData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {
+        console.warn('No se pudo leer localStorage:', e);
+      }
+      return JSON.parse(JSON.stringify(DEFAULT_DATA));
+    }
+
+    function saveData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.data));
+      } catch (e) {
+        console.warn('No se pudo guardar en localStorage:', e);
+      }
+    }
+
+    // Cálculo de media sobre 10 usando IMDb (/10), RT (% -> /10) y Metacritic (/100 -> /10)
+    function computeAverage(item) {
+      const vals = [];
+      if (item.imdb !== null && item.imdb !== '' && !isNaN(item.imdb)) vals.push(Number(item.imdb));
+      if (item.rt !== null && item.rt !== '' && !isNaN(item.rt)) vals.push(Number(item.rt) / 10);
+      if (item.mc !== null && item.mc !== '' && !isNaN(item.mc)) vals.push(Number(item.mc) / 10);
+      if (vals.length === 0) return null;
+      const sum = vals.reduce((a, b) => a + b, 0);
+      return Math.round((sum / vals.length) * 10) / 10;
+    }
+
+    function scoreColorClass(avg) {
+      if (avg === null) return 'bg-slate-800/80 text-slate-500 border-slate-700/60';
+      if (avg >= 8.0) return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
+      if (avg >= 6.5) return 'bg-amber-500/20 text-amber-300 border-amber-500/40';
+      if (avg >= 5.0) return 'bg-orange-500/20 text-orange-300 border-orange-500/40';
+      return 'bg-rose-500/20 text-rose-300 border-rose-500/40';
+    }
+
+    function formatSources(item) {
+      const parts = [];
+      if (item.rt !== null && item.rt !== '' && !isNaN(item.rt)) parts.push(`RT ${item.rt}%`);
+      if (item.imdb !== null && item.imdb !== '' && !isNaN(item.imdb)) parts.push(`IMDb ${Number(item.imdb).toFixed(1).replace('.', ',')}`);
+      if (item.mc !== null && item.mc !== '' && !isNaN(item.mc)) parts.push(`MC ${item.mc}`);
+      return parts.join(' · ');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 2000);
+    }
+
+    // ==============================
+    // Renderizado principal
+    // ==============================
+    function renderTabsAndFilters() {
+      // Pestañas
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === state.tab;
+        btn.className = `tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+          active
+            ? 'bg-amber-400 text-black shadow-sm'
+            : 'text-slate-300 hover:text-white hover:bg-cinema-card'
+        }`;
+      });
+
+      // Filtros de plataforma
+      document.querySelectorAll('.plat-btn').forEach(btn => {
+        const p = btn.dataset.platform;
+        const active = p === state.platform;
+        if (active) {
+          if (p === 'Todas') {
+            btn.className = 'plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition bg-white text-black border-white';
+          } else {
+            btn.className = `plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition ${PLATFORM_STYLES[p].activeBtn}`;
+          }
+        } else {
+          btn.className = 'plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition bg-cinema-card text-slate-300 border-cinema-border hover:border-slate-500';
+        }
+      });
+
+      // Botón "Solo con nota"
+      const btnOnly = document.getElementById('btnOnlyRated');
+      const dotOnly = document.getElementById('dotOnlyRated');
+      if (state.onlyRated) {
+        btnOnly.classList.add('border-amber-500', 'bg-amber-500/15', 'text-amber-300');
+        btnOnly.classList.remove('border-cinema-border', 'bg-cinema-card', 'text-slate-300');
+        dotOnly.classList.add('bg-amber-400');
+        dotOnly.classList.remove('bg-slate-500');
+      } else {
+        btnOnly.classList.remove('border-amber-500', 'bg-amber-500/15', 'text-amber-300');
+        btnOnly.classList.add('border-cinema-border', 'bg-cinema-card', 'text-slate-300');
+        dotOnly.classList.remove('bg-amber-400');
+        dotOnly.classList.add('bg-slate-500');
+      }
+    }
+
+    function filterItems(list) {
+      const q = state.search.trim().toLowerCase();
+      return list.filter(item => {
+        if (state.platform !== 'Todas' && item.platform !== state.platform) return false;
+        if (state.onlyRated && computeAverage(item) === null) return false;
+        if (q) {
+          const hay = `${item.title} ${item.tag || ''} ${item.note || ''} ${item.platform}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderPlatformGroup(containerEl, items, emptyMessageForPlatform = null) {
+      containerEl.innerHTML = '';
+      const platformsToShow = state.platform === 'Todas' ? PLATFORMS : [state.platform];
+      let totalRendered = 0;
+
+      platformsToShow.forEach(plat => {
+        const platItems = items.filter(i => i.platform === plat);
+        const st = PLATFORM_STYLES[plat];
+
+        // Si hay búsqueda o "solo con nota" activo y no hay coincidencias, ocultar grupo vacío
+        if (platItems.length === 0 && (state.search.trim() !== '' || state.onlyRated)) {
+          return;
+        }
+
+        totalRendered += platItems.length;
+
+        const section = document.createElement('div');
+        section.className = 'rounded-xl bg-cinema-bg/60 border border-cinema-border/80 overflow-hidden';
+
+        const header = document.createElement('div');
+        header.className = `flex items-center justify-between px-3 py-1.5 bg-cinema-card/60 border-b border-cinema-border/70 ${st.headerBar}`;
+        header.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="h-2 w-2 rounded-full ${st.dot}"></span>
+            <span class="text-xs font-bold text-white tracking-tight">${plat}</span>
+          </div>
+          <span class="text-[10px] font-semibold text-slate-400">${platItems.length}</span>
+        `;
+        section.appendChild(header);
+
+        const body = document.createElement('div');
+        body.className = 'divide-y divide-cinema-border/50';
+
+        if (platItems.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'px-3 py-2 text-[11px] italic text-slate-500';
+          empty.textContent = emptyMessageForPlatform
+            ? emptyMessageForPlatform(plat)
+            : 'Sin estrenos en este periodo';
+          body.appendChild(empty);
+        } else {
+          platItems.forEach(item => {
+            const avg = computeAverage(item);
+            const sources = formatSources(item);
+            const avgDisplay = avg !== null ? avg.toFixed(1).replace('.', ',') : 's/d';
+
+            const row = document.createElement('button');
+            row.type = 'button';
+            row.className = 'item-row w-full text-left px-3 py-1.5 flex items-center justify-between gap-2.5 cursor-pointer group';
+            row.innerHTML = `
+              <div class="min-w-0 flex-1">
+                <div class="flex items-baseline flex-wrap gap-x-1.5 gap-y-0.5 leading-tight">
+                  <span class="text-xs font-semibold text-slate-100 group-hover:text-amber-300 transition truncate">${escapeHtml(item.title)}</span>
+                  ${item.tag ? `<span class="text-[10px] font-medium text-slate-400">(${escapeHtml(item.tag)})</span>` : ''}
+                </div>
+                ${(sources || item.note) ? `
+                  <div class="text-[10px] text-slate-400 leading-tight mt-0.5 flex flex-wrap items-center gap-x-1.5">
+                    ${sources ? `<span class="text-slate-300 font-medium">${escapeHtml(sources)}</span>` : ''}
+                    ${sources && item.note ? `<span class="text-slate-600">·</span>` : ''}
+                    ${item.note ? `<span class="text-slate-400 italic">${escapeHtml(item.note)}</span>` : ''}
+                  </div>
+                ` : ''}
+              </div>
+              <div class="shrink-0 flex items-center gap-1.5">
+                <span class="inline-flex items-center justify-center min-w-[38px] px-1.5 py-0.5 rounded-md text-[11px] font-bold border ${scoreColorClass(avg)}">
+                  ${avgDisplay}
+                </span>
+                <svg class="w-3 h-3 text-slate-600 group-hover:text-amber-400 transition hidden sm:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536M9 11l6.232-6.232a2.5 2.5 0 013.536 3.536L12.536 14.536a2 2 0 01-.878.514l-3.658.914.914-3.658a2 2 0 01.514-.878z" />
+                </svg>
+              </div>
+            `;
+            row.addEventListener('click', () => openEditModal(item.id));
+            body.appendChild(row);
+          });
+        }
+
+        section.appendChild(body);
+        containerEl.appendChild(section);
+      });
+
+      if (containerEl.children.length === 0) {
+        containerEl.innerHTML = `<div class="py-8 text-center text-xs text-slate-500">No hay títulos que coincidan con los filtros actuales.</div>`;
+      }
+
+      return totalRendered;
+    }
+
+    function renderListings() {
+      const periodItems = state.data.filter(i => i.period === state.tab);
+      const series = filterItems(periodItems.filter(i => i.type === 'serie'));
+      const movies = filterItems(periodItems.filter(i => i.type === 'cine'));
+
+      const sCount = renderPlatformGroup(
+        document.getElementById('seriesContainer'),
+        series,
+        () => state.tab === 'semana' ? 'Sin estrenos de ficción esta semana' : 'Sin estrenos en este periodo'
+      );
+      const mCount = renderPlatformGroup(
+        document.getElementById('moviesContainer'),
+        movies,
+        () => state.tab === 'semana' ? 'Sin estrenos de cine esta semana' : 'Sin estrenos en este periodo'
+      );
+
+      document.getElementById('seriesCount').textContent = `${sCount}`;
+      document.getElementById('moviesCount').textContent = `${mCount}`;
+    }
+
+    function renderRanking() {
+      const filteredAll = filterItems(state.data);
+      const totalSeries = filteredAll.filter(i => i.type === 'serie').length;
+      const totalMovies = filteredAll.filter(i => i.type === 'cine').length;
+
+      // Tarjetas de resumen
+      const summaryEl = document.getElementById('summaryCards');
+      const cards = [
+        { label: 'Total Series', value: totalSeries, accent: 'text-amber-300', border: 'border-amber-500/30' },
+        { label: 'Total Cine', value: totalMovies, accent: 'text-emerald-300', border: 'border-emerald-500/30' },
+        ...PLATFORMS.map(p => ({
+          label: p,
+          value: state.data.filter(i => i.platform === p).length,
+          accent: PLATFORM_STYLES[p].badge.split(' ')[1],
+          border: 'border-cinema-border'
+        }))
+      ];
+      summaryEl.innerHTML = cards.map(c => `
+        <div class="bg-cinema-surface border ${c.border} rounded-xl px-3 py-2.5 flex flex-col justify-between">
+          <span class="text-[10px] font-semibold uppercase tracking-wide text-slate-400 truncate">${escapeHtml(c.label)}</span>
+          <span class="text-xl font-extrabold ${c.accent} mt-0.5">${c.value}</span>
+        </div>
+      `).join('');
+
+      // Ranking general (con nota)
+      const ranked = filteredAll
+        .map(item => ({ item, avg: computeAverage(item) }))
+        .filter(x => x.avg !== null)
+        .sort((a, b) => b.avg - a.avg || a.item.title.localeCompare(b.item.title));
+
+      document.getElementById('rankedTotalBadge').textContent = `${ranked.length} con nota`;
+
+      const globalEl = document.getElementById('globalRankingContainer');
+      if (ranked.length === 0) {
+        globalEl.innerHTML = `<div class="py-8 text-center text-xs text-slate-500">No hay títulos con nota para este filtro. Añade puntuaciones haciendo clic en cualquier título.</div>`;
+      } else {
+        globalEl.innerHTML = ranked.map((entry, idx) => {
+          const { item, avg } = entry;
+          const st = PLATFORM_STYLES[item.platform];
+          const sources = formatSources(item);
+          const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}`;
+          const periodLabel = item.period === 'semana' ? '14–20 Dic' : 'Nov 2026';
+
+          return `
+            <button type="button" data-edit-id="${item.id}" class="item-row w-full text-left px-3 py-2 rounded-xl bg-cinema-bg/70 border border-cinema-border/80 flex items-center justify-between gap-2.5">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-6 text-center text-xs font-extrabold text-slate-400 shrink-0">${medal}</span>
+                <div class="min-w-0">
+                  <div class="flex items-center flex-wrap gap-1.5 leading-tight">
+                    <span class="text-xs font-bold text-white truncate">${escapeHtml(item.title)}</span>
+                    ${item.tag ? `<span class="text-[10px] text-slate-400">(${escapeHtml(item.tag)})</span>` : ''}
+                  </div>
+                  <div class="flex flex-wrap items-center gap-1.5 mt-0.5">
+                    <span class="text-[9px] font-bold px-1.5 py-0.5 rounded-full ${st.badge}">${item.platform}</span>
+                    <span class="text-[10px] text-slate-400">${item.type === 'serie' ? 'Serie' : 'Cine'} · ${periodLabel}</span>
+                    ${sources ? `<span class="text-[10px] text-slate-300">· ${escapeHtml(sources)}</span>` : ''}
+                  </div>
+                </div>
+              </div>
+              <span class="shrink-0 min-w-[42px] text-center px-2 py-1 rounded-lg text-xs font-extrabold border ${scoreColorClass(avg)}">
+                ${avg.toFixed(1).replace('.', ',')}
+              </span>
+            </button>
+          `;
+        }).join('');
+
+        globalEl.querySelectorAll('[data-edit-id]').forEach(btn => {
+          btn.addEventListener('click', () => openEditModal(btn.dataset.editId));
+        });
+      }
+
+      // Ranking por plataforma
+      const platRankEl = document.getElementById('platformRankingContainer');
+      const plats = state.platform === 'Todas' ? PLATFORMS : [state.platform];
+      platRankEl.innerHTML = plats.map(plat => {
+        const st = PLATFORM_STYLES[plat];
+        const topPlat = state.data
+          .filter(i => i.platform === plat)
+          .map(item => ({ item, avg: computeAverage(item) }))
+          .filter(x => x.avg !== null)
+          .sort((a, b) => b.avg - a.avg);
+
+        return `
+          <div class="rounded-xl bg-cinema-bg/70 border border-cinema-border/80 overflow-hidden">
+            <div class="px-3 py-1.5 bg-cinema-card/60 border-b border-cinema-border/70 flex items-center justify-between ${st.headerBar}">
+              <span class="text-xs font-bold text-white flex items-center gap-2">
+                <span class="h-2 w-2 rounded-full ${st.dot}"></span>
+                ${plat}
+              </span>
+              <span class="text-[10px] text-slate-400">${topPlat.length} valoradas</span>
+            </div>
+            <div class="divide-y divide-cinema-border/50">
+              ${topPlat.length === 0
+                ? `<div class="px-3 py-2 text-[11px] italic text-slate-500">Sin títulos con nota todavía</div>`
+                : topPlat.map(({ item, avg }, i) => `
+                  <button type="button" data-edit-id="${item.id}" class="item-row w-full text-left px-3 py-1.5 flex items-center justify-between gap-2">
+                    <div class="min-w-0">
+                      <span class="text-[11px] font-semibold text-slate-200 truncate block">${i + 1}. ${escapeHtml(item.title)}</span>
+                      <span class="text-[10px] text-slate-500">${item.type === 'serie' ? 'Serie' : 'Cine'} · ${formatSources(item)}</span>
+                    </div>
+                    <span class="shrink-0 px-1.5 py-0.5 rounded-md text-[11px] font-bold border ${scoreColorClass(avg)}">${avg.toFixed(1).replace('.', ',')}</span>
+                  </button>
+                `).join('')
+              }
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      platRankEl.querySelectorAll('[data-edit-id]').forEach(btn => {
+        btn.addEventListener('click', () => openEditModal(btn.dataset.editId));
+      });
+    }
+
+    function render() {
+      renderTabsAndFilters();
+      const viewListings = document.getElementById('viewListings');
+      const viewRanking = document.getElementById('viewRanking');
+
+      if (state.tab === 'ranking') {
+        viewListings.classList.add('hidden');
+        viewRanking.classList.remove('hidden');
+        renderRanking();
+      } else {
+        viewRanking.classList.add('hidden');
+        viewListings.classList.remove('hidden');
+        renderListings();
+      }
+    }
+
+    // ==============================
+    // Modal de edición
+    // ==============================
+    function updateModalPreview() {
+      const imdbVal = document.getElementById('inputImdb').value;
+      const rtVal = document.getElementById('inputRt').value;
+      const mcVal = document.getElementById('inputMc').value;
+      const avg = computeAverage({
+        imdb: imdbVal === '' ? null : Number(imdbVal),
+        rt: rtVal === '' ? null : Number(rtVal),
+        mc: mcVal === '' ? null : Number(mcVal)
+      });
+      const el = document.getElementById('modalPreviewAvg');
+      el.textContent = avg !== null ? avg.toFixed(1).replace('.', ',') : 's/d';
+    }
+
+    function openEditModal(id) {
+      const item = state.data.find(x => x.id === id);
+      if (!item) return;
+      state.editingId = id;
+
+      const badge = document.getElementById('modalPlatformBadge');
+      badge.textContent = item.platform;
+      badge.className = `text-[10px] font-bold px-2 py-0.5 rounded-full ${PLATFORM_STYLES[item.platform].badge}`;
+
+      document.getElementById('modalMetaBadge').textContent =
+        `${item.type === 'serie' ? 'Serie' : 'Cine'} · ${item.period === 'semana' ? '14–20 Dic 2026' : 'Noviembre 2026'}${item.tag ? ' · ' + item.tag : ''}`;
+      document.getElementById('modalTitle').textContent = item.title;
+
+      document.getElementById('inputImdb').value = item.imdb ?? '';
+      document.getElementById('inputRt').value = item.rt ?? '';
+      document.getElementById('inputMc').value = item.mc ?? '';
+      document.getElementById('inputNote').value = item.note ?? '';
+      updateModalPreview();
+
+      document.getElementById('editModal').classList.remove('hidden');
+      document.getElementById('inputImdb').focus();
+    }
+
+    function closeEditModal() {
+      state.editingId = null;
+      document.getElementById('editModal').classList.add('hidden');
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // ==============================
+    // Eventos
+    // ==============================
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.tab = btn.dataset.tab;
+        render();
+      });
+    });
+
+    document.querySelectorAll('.plat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.platform = btn.dataset.platform;
+        render();
+      });
+    });
+
+    document.getElementById('btnOnlyRated').addEventListener('click', () => {
+      state.onlyRated = !state.onlyRated;
+      render();
+    });
+
+    const searchInput = document.getElementById('searchInput');
+    const clearSearch = document.getElementById('clearSearch');
+    searchInput.addEventListener('input', e => {
+      state.search = e.target.value;
+      clearSearch.classList.toggle('hidden', state.search.length === 0);
+      render();
+    });
+    clearSearch.addEventListener('click', () => {
+      state.search = '';
+      searchInput.value = '';
+      clearSearch.classList.add('hidden');
+      render();
+    });
+
+    function resetAllData() {
+      state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      saveData();
+      render();
+      showToast('Datos originales restaurados');
+    }
+    document.getElementById('btnReset').addEventListener('click', resetAllData);
+    document.getElementById('btnResetDesktop').addEventListener('click', resetAllData);
+
+    // Eventos del modal
+    ['inputImdb', 'inputRt', 'inputMc'].forEach(id => {
+      document.getElementById(id).addEventListener('input', updateModalPreview);
+    });
+    document.getElementById('closeModal').addEventListener('click', closeEditModal);
+    document.getElementById('cancelModal').addEventListener('click', closeEditModal);
+    document.getElementById('editModal').addEventListener('click', e => {
+      if (e.target.id === 'editModal') closeEditModal();
+    });
+    document.getElementById('btnClearScores').addEventListener('click', () => {
+      document.getElementById('inputImdb').value = '';
+      document.getElementById('inputRt').value = '';
+      document.getElementById('inputMc').value = '';
+      updateModalPreview();
+    });
+
+    document.getElementById('editForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const item = state.data.find(x => x.id === state.editingId);
+      if (!item) return;
+
+      const imdbVal = document.getElementById('inputImdb').value;
+      const rtVal = document.getElementById('inputRt').value;
+      const mcVal = document.getElementById('inputMc').value;
+
+      item.imdb = imdbVal === '' ? null : Math.min(10, Math.max(0, Number(imdbVal)));
+      item.rt = rtVal === '' ? null : Math.min(100, Math.max(0, Number(rtVal)));
+      item.mc = mcVal === '' ? null : Math.min(100, Math.max(0, Number(mcVal)));
+      item.note = document.getElementById('inputNote').value.trim();
+
+      saveData();
+      closeEditModal();
+      render();
+      showToast(`Guardado: ${item.title}`);
+    });
+
+    // Cerrar modal con Escape
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !document.getElementById('editModal').classList.contains('hidden')) {
+        closeEditModal();
+      }
+    });
+
+    // Arranque inicial
+    render();
+  </script>
+</body>
+</html>
+```
