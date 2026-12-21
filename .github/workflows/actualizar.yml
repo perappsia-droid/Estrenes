@@ -1,23 +1,31 @@
 name: Actualizar Estrenos
+
 on:
   schedule:
-    - cron: "0 8 * * 1"
+    - cron: "0 7 * * 1"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  actualizar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/build.py
-      - run: |
+      - name: Obtenir estrenes de TMDB
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python scripts/fetch_tmdb.py
+      - name: Construir index.html
+        run: python scripts/build.py
+      - name: Guardar canvis
+        run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html
-          git diff --cached --quiet || (git commit -m "chore: actualizar estrenos" && git push)
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/estrenos.json index.html
+          git diff --staged --quiet || git commit -m "Actualitzar estrenes setmanals"
+          git push
