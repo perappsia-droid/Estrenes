@@ -415,13 +415,17 @@
       const latest = [payload.semana, ORIGINAL_WEEK, ...result.map(item => item.week)].sort().pop();
       const byKey = new Map(result.map(item => [catalogueKey(item.type, item.platform, [item.title,item.tag].filter(Boolean).join(' '), item.week),item]));
       const ids = new Set(result.map(item => item.id));
+      const available = new Set();
+      const validatedWeeks = new Set();
       for (const snapshot of snapshots) {
         if (!WEEK_PATTERN.test(snapshot.semana || '')) throw new Error('Fecha inválida');
+        validatedWeeks.add(snapshot.semana);
         for (const [field,type] of [['series','serie'],['cine','cine']]) {
           if (!Array.isArray(snapshot[field])) throw new Error('Catálogo inválido');
           for (const entry of snapshot[field]) {
             if (!entry || typeof entry.titulo !== 'string' || !entry.titulo.trim() || !PLATFORMS.includes(entry.plataforma)) throw new Error('Título inválido');
             const key = catalogueKey(type, entry.plataforma, entry.titulo, snapshot.semana);
+            available.add(key);
             if (byKey.has(key)) continue;
             const id = 'auto-' + Array.from(new TextEncoder().encode(key), b=>b.toString(16).padStart(2,'0')).join('');
             if (ids.has(id)) continue;
@@ -432,7 +436,13 @@
         }
       }
       for (const item of result) item.period = item.week === latest ? 'semana' : 'noviembre';
-      return {data:result, week:latest};
+      // Remove only obsolete automatic entries without personal annotations; keep original/manual data.
+      const kept = result.filter(item => {
+        if (!item.id.startsWith('auto-') || !validatedWeeks.has(item.week)) return true;
+        if (item.imdb != null || item.rt != null || item.mc != null || (item.note || '').trim()) return true;
+        return available.has(catalogueKey(item.type, item.platform, [item.title,item.tag].filter(Boolean).join(' '), item.week));
+      });
+      return {data:kept, week:latest};
     }
     let catalogueWeek = '';
     function updateWeekLabels() {
@@ -449,7 +459,7 @@
         const merged = mergeCatalogue(state.data, await response.json());
         state.data = merged.data; catalogueWeek = merged.week;
         saveData(); render();
-        label.textContent = 'Catálogo TMDB: ' + catalogueWeek + ' · Puede no incluir todas las incorporaciones a plataformas.';
+        label.textContent = 'Catálogo TMDB: ' + catalogueWeek + ' · Fechas de estreno y disponibilidad TMDB/JustWatch; no todas las altas de catálogo.';
       } catch (error) {
         label.textContent = 'Catálogo guardado en el dispositivo · No se pudo consultar la actualización.';
       }
