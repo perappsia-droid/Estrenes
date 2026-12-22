@@ -1,62 +1,35 @@
+"""Validate the weekly catalogue and retain earlier weekly snapshots."""
 import datetime
 import json
-import os
-import urllib.parse
-import urllib.request
+import subprocess
 from pathlib import Path
 
-API_KEY = os.environ["TMDB_API_KEY"]
-BASE = "https://api.themoviedb.org/3"
+path = Path("data/estrenos.json")
+platforms = {"Netflix", "Movistar Plus+", "Disney+", "Prime Video"}
 
-PROVIDERS = {
-    "Netflix": 8,
-    "Movistar Plus+": 149,
-    "Disney+": 337,
-    "Prime Video": 119,
-}
+def validate(catalogue):
+    start, end = catalogue["semana"].split(" a ")
+    start = datetime.date.fromisoformat(start)
+    end = datetime.date.fromisoformat(end)
+    if start.weekday() != 0 or end - start != datetime.timedelta(days=6):
+        raise ValueError("Invalid week")
+    for key in ("series", "cine"):
+        if not isinstance(catalogue[key], list):
+            raise ValueError("Invalid catalogue")
+        for item in catalogue[key]:
+            if not isinstance(item["titulo"], str) or not item["titulo"].strip() or item["plataforma"] not in platforms:
+                raise ValueError("Invalid title or platform")
+    return {key: catalogue[key] for key in ("semana", "series", "cine")}
 
-today = datetime.date.today()
-monday = today - datetime.timedelta(days=today.weekday())
-sunday = monday + datetime.timedelta(days=6)
-
-
-def fetch_json(path, params):
-    q = urllib.parse.urlencode({"api_key": API_KEY, "language": "es-ES", **params})
-    with urllib.request.urlopen(f"{BASE}{path}?{q}", timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
-
-
-def collect(media_type, date_from_key, date_to_key, without_genres):
-    items = []
-    for name, pid in PROVIDERS.items():
-        data = fetch_json(
-            f"/discover/{media_type}",
-            {
-                "watch_region": "ES",
-                "with_watch_providers": str(pid),
-                "with_watch_monetization_types": "flatrate",
-                date_from_key: monday.isoformat(),
-                date_to_key: sunday.isoformat(),
-                "without_genres": without_genres,
-                "sort_by": "popularity.desc",
-            },
-        )
-        for row in data.get("results", [])[:8]:
-            title = row.get("name") if media_type == "tv" else row.get("title")
-            if title:
-                items.append({"titulo": title, "plataforma": name, "media": None})
-    return items
-
-
-payload = {
-    "semana": f"{monday.isoformat()} a {sunday.isoformat()}",
-    "series": collect("tv", "first_air_date.gte", "first_air_date.lte", "99,10762"),
-    "cine": collect("movie", "primary_release_date.gte", "primary_release_date.lte", "99,10751"),
-}
-
-Path("data").mkdir(exist_ok=True)
-Path("data/estrenos.json").write_text(
-    json.dumps(payload, ensure_ascii=False, indent=2),
-    encoding="utf-8",
-)
-print(f"OK: {len(payload['series'])} series i {len(payload['cine'])} cine")
+current = validate(json.loads(path.read_text(encoding="utf-8")))
+previous = subprocess.run(["git", "show", "HEAD:data/estrenos.json"], capture_output=True, text=True, encoding="utf-8")
+history = {}
+if previous.returncode == 0:
+    old = json.loads(previous.stdout)
+    for snapshot in [*old.get("historico", []), old]:
+        snapshot = validate(snapshot)
+        if snapshot["semana"] < current["semana"]:
+            history[snapshot["semana"]] = snapshot
+current["historico"] = [history[week] for week in sorted(history)]
+path.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+print("Catalogue validated:", current["semana"], len(current["series"]), "series,", len(current["cine"]), "movies")
