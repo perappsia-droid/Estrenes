@@ -84,8 +84,14 @@
             </p>
           </div>
           <button id="btnReset" title="Restaurar datos originales" class="md:hidden text-[11px] px-2.5 py-1.5 rounded-lg bg-cinema-card border border-cinema-border text-slate-300 hover:text-white hover:border-slate-500 transition">
-            Restaurar
+            Datos originales
           </button>
+        </div>
+
+        <div class="flex flex-wrap gap-2 items-center" aria-label="Copias de seguridad">
+          <button type="button" id="btnBackupJson" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-cinema-card border border-cinema-border text-slate-100">💾 Backup</button>
+          <button type="button" id="btnRestoreJson" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-cinema-card border border-cinema-border text-slate-100">📂 Restaurar backup</button>
+          <input type="file" id="backupJsonFile" accept=".json,application/json" class="hidden" />
         </div>
 
         <!-- Navegación por pestañas / periodos -->
@@ -127,7 +133,7 @@
             <button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-xs">&times;</button>
           </div>
           <button id="btnResetDesktop" title="Restaurar datos originales" class="hidden md:inline-flex text-[11px] px-2.5 py-1 rounded-lg bg-cinema-card border border-cinema-border text-slate-400 hover:text-white hover:border-slate-500 transition">
-            Restaurar
+            Datos originales
           </button>
         </div>
       </div>
@@ -776,6 +782,7 @@
     });
 
     function resetAllData() {
+      if (!confirm('¿Restaurar el catálogo original? Se perderán las puntuaciones y notas locales.')) return;
       state.data = JSON.parse(JSON.stringify(DEFAULT_DATA));
       saveData();
       render();
@@ -825,6 +832,42 @@
       }
     });
 
+    // Copias de seguridad personales: solo en el dispositivo.
+    const BACKUP_APP = "Estrenes";
+    function exportPersonalBackup() {
+      const payload = { app: BACKUP_APP, version: 1, exportedAt: new Date().toISOString(), data: state.data };
+      const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], {type:'application/json'}));
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = BACKUP_APP + '-backup-' + new Date().toISOString().slice(0,10) + '.json';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast('Copia de seguridad generada');
+    }
+    function validatePersonalBackup(payload) {
+      if (!payload || payload.app !== BACKUP_APP || payload.version !== 1 || !Array.isArray(payload.data) || !payload.data.length || payload.data.length > 20000) throw new Error('Archivo incorrecto o de otra aplicación.');
+      const ids = new Set();
+      const rating = (v,max) => { if (v === null || v === '') return null; if (typeof v !== 'number' || !Number.isFinite(v) || v < 0 || v > max) throw new Error('Puntuación inválida.'); return v; };
+      return payload.data.map(item => {
+        if (!item || typeof item.id !== 'string' || !/^[a-zA-Z0-9_-]+$/.test(item.id) || ids.has(item.id) || !PLATFORMS.includes(item.platform) || !['semana','noviembre'].includes(item.period) || !['serie','cine'].includes(item.type) || typeof item.title !== 'string' || !item.title.trim() || typeof item.tag !== 'string' || typeof item.note !== 'string') throw new Error('Datos inválidos en la copia.');
+        ids.add(item.id);
+        return {id:item.id, period:item.period, type:item.type, platform:item.platform, title:item.title, tag:item.tag, imdb:rating(item.imdb,10), rt:rating(item.rt,100), mc:rating(item.mc,100), note:item.note};
+      });
+    }
+    document.getElementById('btnBackupJson').addEventListener('click', exportPersonalBackup);
+    document.getElementById('btnRestoreJson').addEventListener('click', () => document.getElementById('backupJsonFile').click());
+    document.getElementById('backupJsonFile').addEventListener('change', async e => {
+      const file = e.target.files[0]; e.target.value = ''; if (!file) return;
+      try {
+        if (file.size > 10000000) throw new Error('Archivo demasiado grande.');
+        const data = validatePersonalBackup(JSON.parse(await file.text()));
+        if (!confirm('Restaurar ' + data.length + ' títulos del backup? Se sustituirán los datos actuales. Haz una copia primero si quieres conservarlos.')) return;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        state.data = data; render(); showToast('Backup restaurado correctamente');
+      } catch (error) { alert('No se pudo restaurar: ' + error.message); }
+    });
+
+    // Arranque inicial
     render();
   </script>
 </body>
