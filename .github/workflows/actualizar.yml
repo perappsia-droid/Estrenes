@@ -20,7 +20,10 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python scripts/fetch_tmdb.py
-      - name: Construir index.html
+      - name: Validar catàleg i complementar novetats
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          STREAMING_API_KEY: ${{ secrets.STREAMING_API_KEY }}
         run: python scripts/build.py
       - name: Guardar canvis
         run: |
