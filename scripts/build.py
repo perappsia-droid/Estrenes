@@ -10,6 +10,7 @@ import unicodedata
 from zoneinfo import ZoneInfo
 from fetch_tmdb import fetch_json, eligible, tv_details
 from pathlib import Path
+from ratings import enrich
 
 path = Path("data/estrenos.json")
 platforms = {"Netflix", "Movistar Plus+", "Disney+", "Prime Video"}
@@ -168,5 +169,6 @@ if previous.returncode == 0:
             history[snapshot["semana"]] = snapshot
 current["streaming_status"] = supplement(current, history, old_snapshots)
 current["historico"] = [history[week] for week in sorted(history)]
+enrich([current, *current["historico"]], old_snapshots)
 path.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print("Catalogue validated:", current["semana"], len(current["series"]), "series,", len(current["cine"]), "movies")

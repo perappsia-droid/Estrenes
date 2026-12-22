@@ -207,7 +207,7 @@
     <p class="mt-3 text-center text-[11px] text-slate-400">Disponibilidad proporcionada por <a class="underline" href="https://www.movieofthenight.com/about/api" target="_blank" rel="noopener noreferrer">Streaming Availability API by Movie of the Night</a> y TMDB/JustWatch.</p>
     <!-- Nota al pie -->
     <footer class="mt-6 pb-4 text-center text-[11px] text-slate-500">
-      Haz clic en cualquier título para añadir o editar sus puntuaciones de <strong class="text-slate-400">IMDb</strong>, <strong class="text-slate-400">Rotten Tomatoes</strong> y <strong class="text-slate-400">Metacritic</strong>. La media sobre 10 se recalcula al instante y se guarda en tu navegador (<code class="text-slate-400">localStorage</code>).
+      Media /10 solo con fuentes disponibles. IMDb, Rotten Tomatoes (RT, porcentaje de críticas positivas) y Metacritic vía OMDb, más TMDB. Las puntuaciones automáticas de series son globales, no por temporada.
     </footer>
   </main>
 
@@ -230,7 +230,8 @@
       </div>
 
       <form id="editForm" class="p-4 space-y-3.5">
-        <div class="grid grid-cols-3 gap-2.5">
+        <p class="text-xs text-slate-400">Las correcciones tienen prioridad. Deja un campo vacío para usar la nota automática indicada. RT es un porcentaje. En series las notas automáticas son globales.</p>
+        <div class="grid grid-cols-2 gap-2.5">
           <div>
             <label for="inputImdb" class="block text-[11px] font-semibold text-slate-300 mb-1">IMDb <span class="text-slate-500">(/10)</span></label>
             <input id="inputImdb" type="number" step="0.1" min="0" max="10" placeholder="ej. 7.8" class="w-full px-2.5 py-1.5 rounded-lg text-xs bg-cinema-bg border border-cinema-border text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/40" />
@@ -242,6 +243,10 @@
           <div>
             <label for="inputMc" class="block text-[11px] font-semibold text-slate-300 mb-1">Metacritic <span class="text-slate-500">(/100)</span></label>
             <input id="inputMc" type="number" step="1" min="0" max="100" placeholder="ej. 74" class="w-full px-2.5 py-1.5 rounded-lg text-xs bg-cinema-bg border border-cinema-border text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/40" />
+          </div>
+          <div>
+            <label for="inputTmdb" class="block text-[11px] font-semibold text-slate-300 mb-1">TMDB <span class="text-slate-500">(/10)</span></label>
+            <input id="inputTmdb" type="number" step="0.1" min="0" max="10" placeholder="ej. 7.8" class="w-full px-2.5 py-1.5 rounded-lg text-xs bg-cinema-bg border border-cinema-border text-white focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500/40" />
           </div>
         </div>
 
@@ -427,11 +432,16 @@
             if (!entry || typeof entry.titulo !== 'string' || !entry.titulo.trim() || !PLATFORMS.includes(entry.plataforma)) throw new Error('Título inválido');
             const key = catalogueKey(type, entry.plataforma, entry.titulo, snapshot.semana);
             available.add(key);
-            if (byKey.has(key)) { if (/^\d{4}-\d{2}-\d{2}$/.test(entry.alta_catalogo || '')) byKey.get(key).alta = entry.alta_catalogo; continue; }
+            const automatic = readScores(entry.notas);
+            if (byKey.has(key)) {
+              const existingRow = byKey.get(key);
+              if (entry.notas) existingRow.automatic = automatic;
+              if (/^\d{4}-\d{2}-\d{2}$/.test(entry.alta_catalogo || '')) existingRow.alta = entry.alta_catalogo;
+              continue;
+            }
             const id = 'auto-' + Array.from(new TextEncoder().encode(key), b=>b.toString(16).padStart(2,'0')).join('');
             if (ids.has(id)) continue;
-            const score = (v,max) => typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= max ? v : null;
-            const row = {id, week:snapshot.semana, period:'noviembre', type, platform:entry.plataforma, title:entry.titulo.trim(), tag:'', alta:/^\d{4}-\d{2}-\d{2}$/.test(entry.alta_catalogo || '') ? entry.alta_catalogo : '', imdb:score(entry.notas?.imdb,10), rt:score(entry.notas?.rt,100), mc:score(entry.notas?.mc,100), note:''};
+            const row = {id, week:snapshot.semana, period:'noviembre', type, platform:entry.plataforma, title:entry.titulo.trim(), tag:'', alta:/^\d{4}-\d{2}-\d{2}$/.test(entry.alta_catalogo || '') ? entry.alta_catalogo : '', automatic, imdb:null, rt:null, mc:null, tmdb:null, note:''};
             result.push(row); byKey.set(key,row); ids.add(id);
           }
         }
@@ -440,7 +450,7 @@
       // Remove only obsolete automatic entries without personal annotations; keep original/manual data.
       const kept = result.filter(item => {
         if (!item.id.startsWith('auto-') || !validatedWeeks.has(item.week)) return true;
-        if (item.imdb != null || item.rt != null || item.mc != null || (item.note || '').trim()) return true;
+        if (item.imdb != null || item.rt != null || item.mc != null || item.tmdb != null || (item.note || '').trim()) return true;
         return available.has(catalogueKey(item.type, item.platform, [item.title,item.tag].filter(Boolean).join(' '), item.week));
       });
       return {data:kept, week:latest, streaming:payload.streaming_status};
@@ -466,11 +476,29 @@
       }
     }
 
-    function computeAverage(item) {
+    function readScores(values = {}) {
+      const result = {};
+      for (const [field, max] of Object.entries({imdb:10, rt:100, mc:100, tmdb:10})) {
+        const value = values?.[field];
+        result[field] = Number.isFinite(value) && value >= 0 && value <= max ? value : null;
+      }
+      return result;
+    }
+
+    function effectiveScores(item) {
+      const scores = readScores(item);
+      const automatic = readScores(item.automatic);
+      for (const field in scores) scores[field] ??= automatic[field];
+      return scores;
+    }
+
+    function computeAverage(row) {
+      const item = effectiveScores(row);
       const vals = [];
       if (item.imdb !== null && item.imdb !== '' && !isNaN(item.imdb)) vals.push(Number(item.imdb));
       if (item.rt !== null && item.rt !== '' && !isNaN(item.rt)) vals.push(Number(item.rt) / 10);
       if (item.mc !== null && item.mc !== '' && !isNaN(item.mc)) vals.push(Number(item.mc) / 10);
+      if (item.tmdb != null) vals.push(item.tmdb);
       if (vals.length === 0) return null;
       const sum = vals.reduce((a, b) => a + b, 0);
       return Math.round((sum / vals.length) * 10) / 10;
@@ -484,11 +512,13 @@
       return 'bg-rose-500/20 text-rose-300 border-rose-500/40';
     }
 
-    function formatSources(item) {
+    function formatSources(row) {
+      const item = effectiveScores(row);
       const parts = [];
       if (item.rt !== null && item.rt !== '' && !isNaN(item.rt)) parts.push(`RT ${item.rt}%`);
       if (item.imdb !== null && item.imdb !== '' && !isNaN(item.imdb)) parts.push(`IMDb ${Number(item.imdb).toFixed(1).replace('.', ',')}`);
       if (item.mc !== null && item.mc !== '' && !isNaN(item.mc)) parts.push(`MC ${item.mc}`);
+      if (item.tmdb != null) parts.push('TMDB ' + item.tmdb.toLocaleString('es-ES'));
       return parts.join(' · ');
     }
 
@@ -777,6 +807,8 @@
       const rtVal = document.getElementById('inputRt').value;
       const mcVal = document.getElementById('inputMc').value;
       const avg = computeAverage({
+        automatic: state.data.find(x => x.id === state.editingId)?.automatic,
+        tmdb: document.getElementById('inputTmdb').valueAsNumber,
         imdb: imdbVal === '' ? null : Number(imdbVal),
         rt: rtVal === '' ? null : Number(rtVal),
         mc: mcVal === '' ? null : Number(mcVal)
@@ -800,6 +832,11 @@
       document.getElementById('inputImdb').value = item.imdb ?? '';
       document.getElementById('inputRt').value = item.rt ?? '';
       document.getElementById('inputMc').value = item.mc ?? '';
+      document.getElementById('inputTmdb').value = item.tmdb ?? '';
+      for (const field of ['Imdb','Rt','Mc','Tmdb']) {
+        const value = item.automatic?.[field.toLowerCase()];
+        document.getElementById('input'+field).placeholder = value == null ? 's/d' : 'Auto ' + value;
+      }
       document.getElementById('inputNote').value = item.note ?? '';
       updateModalPreview();
 
@@ -864,7 +901,7 @@
     document.getElementById('btnReset').addEventListener('click', resetAllData);
     document.getElementById('btnResetDesktop').addEventListener('click', resetAllData);
 
-    ['inputImdb', 'inputRt', 'inputMc'].forEach(id => {
+    ['inputImdb', 'inputRt', 'inputMc', 'inputTmdb'].forEach(id => {
       document.getElementById(id).addEventListener('input', updateModalPreview);
     });
     document.getElementById('closeModal').addEventListener('click', closeEditModal);
@@ -876,6 +913,7 @@
       document.getElementById('inputImdb').value = '';
       document.getElementById('inputRt').value = '';
       document.getElementById('inputMc').value = '';
+      document.getElementById('inputTmdb').value = '';
       updateModalPreview();
     });
 
@@ -891,6 +929,7 @@
       item.imdb = imdbVal === '' ? null : Math.min(10, Math.max(0, Number(imdbVal)));
       item.rt = rtVal === '' ? null : Math.min(100, Math.max(0, Number(rtVal)));
       item.mc = mcVal === '' ? null : Math.min(100, Math.max(0, Number(mcVal)));
+      item.tmdb = readScores({tmdb:document.getElementById('inputTmdb').valueAsNumber}).tmdb;
       item.note = document.getElementById('inputNote').value.trim();
 
       saveData();
@@ -924,7 +963,7 @@
       return payload.data.map(item => {
         if (!item || typeof item.id !== 'string' || !/^[a-zA-Z0-9_-]+$/.test(item.id) || ids.has(item.id) || !PLATFORMS.includes(item.platform) || !['semana','noviembre'].includes(item.period) || !['serie','cine'].includes(item.type) || typeof item.title !== 'string' || !item.title.trim() || typeof item.tag !== 'string' || typeof item.note !== 'string') throw new Error('Datos inválidos en la copia.');
         ids.add(item.id);
-        return {id:item.id, alta:/^\d{4}-\d{2}-\d{2}$/.test(item.alta || '') ? item.alta : '', week:WEEK_PATTERN.test(item.week || '') ? item.week : itemWeek(item), period:item.period, type:item.type, platform:item.platform, title:item.title, tag:item.tag, imdb:rating(item.imdb,10), rt:rating(item.rt,100), mc:rating(item.mc,100), note:item.note};
+        return {id:item.id, alta:/^\d{4}-\d{2}-\d{2}$/.test(item.alta || '') ? item.alta : '', week:WEEK_PATTERN.test(item.week || '') ? item.week : itemWeek(item), period:item.period, type:item.type, platform:item.platform, title:item.title, tag:item.tag, imdb:rating(item.imdb,10), rt:rating(item.rt,100), mc:rating(item.mc,100), tmdb:rating(item.tmdb ?? null,10), automatic:readScores(item.automatic), note:item.note};
       });
     }
     document.getElementById('btnBackupJson').addEventListener('click', exportPersonalBackup);
