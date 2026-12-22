@@ -34,7 +34,163 @@
       "fecha": "2026-12-21"
     }
   ],
-  "cine": [],
+  "cine": [
+    {
+      "titulo": "Cristal oscuro",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 11639,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Incautos",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 53750,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Pecker",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 11855,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Hora punta II",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 5175,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Hora punta",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 2109,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "El diario de Noa",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 11036,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Rambo III",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 1370,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Rambo: Acorralado Parte II",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 1369,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Acorralado",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 1368,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Yakari",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 670497,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "El inglés que cogió la maleta y se fue al fin del mundo",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 642546,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Albert",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 429657,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Henry Danger: La película",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 926670,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "El pasado",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 152780,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Vivir la tierra",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 1421153,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "Miraculous World: Las Aventuras de Ladybug en Londres, la carrera contra el tiempo",
+      "plataforma": "Netflix",
+      "media": null,
+      "tmdb_id": 1147416,
+      "alta_catalogo": "2026-12-22"
+    },
+    {
+      "titulo": "A ojos de otros",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 1341422,
+      "alta_catalogo": "2026-12-21"
+    },
+    {
+      "titulo": "Otra reunión de acusados",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 14589,
+      "alta_catalogo": "2026-12-21"
+    },
+    {
+      "titulo": "El coleccionista de huesos",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 9481,
+      "alta_catalogo": "2026-12-21"
+    },
+    {
+      "titulo": "Cold War",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 440298,
+      "alta_catalogo": "2026-12-21"
+    },
+    {
+      "titulo": "Prometido el cielo",
+      "plataforma": "Movistar Plus+",
+      "media": null,
+      "tmdb_id": 1218412,
+      "alta_catalogo": "2026-12-21"
+    },
+    {
+      "titulo": "Operación Teherán",
+      "plataforma": "Prime Video",
+      "media": null,
+      "tmdb_id": 1228834,
+      "alta_catalogo": "2026-12-21"
+    }
+  ],
+  "streaming_status": "partial",
   "historico": [
     {
       "semana": "2026-12-14 a 2026-12-20",
@@ -45,7 +201,440 @@
           "notas": {
             "rt": 89
           },
-          "media": 8.9
+          "media": 8.9,
+          "alta_catalogo": "2026-12-16"
+        },
+        {
+          "titulo": "Los casos de Susan Ryeland T3",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 241548,
+          "alta_catalogo": "2026-12-20",
+          "temporada": 3
+        },
+        {
+          "titulo": "Ley y orden: Unidad de Víctimas Especiales T20",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2734,
+          "alta_catalogo": "2026-12-20",
+          "temporada": 20
+        },
+        {
+          "titulo": "Entre tierras T2",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 233592,
+          "alta_catalogo": "2026-12-20",
+          "temporada": 2
+        },
+        {
+          "titulo": "Schnick Schnack Pumuckl treibt Schabernack T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 318632,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 1
+        },
+        {
+          "titulo": "Galactic Defense Force T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 343091,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 1
+        },
+        {
+          "titulo": "Dystopia T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 84609,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 1
+        },
+        {
+          "titulo": "South Park T1",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 1
+        },
+        {
+          "titulo": "South Park T18",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 18
+        },
+        {
+          "titulo": "South Park T22",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 22
+        },
+        {
+          "titulo": "South Park T2",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 2
+        },
+        {
+          "titulo": "South Park T8",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 8
+        },
+        {
+          "titulo": "South Park T23",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 23
+        },
+        {
+          "titulo": "South Park T7",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 7
+        },
+        {
+          "titulo": "South Park T6",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 6
+        },
+        {
+          "titulo": "South Park T4",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2190,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 4
+        },
+        {
+          "titulo": "Ley y orden: Unidad de Víctimas Especiales T16",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 2734,
+          "alta_catalogo": "2026-12-19",
+          "temporada": 16
+        },
+        {
+          "titulo": "Hombres de Ley: Bass Reeves T1",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 157732,
+          "alta_catalogo": "2026-12-18",
+          "temporada": 1
+        },
+        {
+          "titulo": "Quiztopía T1",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 283220,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "9-1-1 T5",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 75219,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 5
+        },
+        {
+          "titulo": "Enemigo Público T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 66384,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "Enemigo Público T2",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 66384,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "Vida T2",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 77031,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "Vida T1",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 77031,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "Vida T3",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 77031,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 3
+        },
+        {
+          "titulo": "KPop Demon Hunters Bonus Content T1",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 315952,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "KPop Demon Hunters Bonus Content T2",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 315952,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "Volver a florecer T2",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 283579,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "La jaula T2",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 230003,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "Tierra desacostumbrada T1",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 289729,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "The Equalizer T1",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 95205,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "Call Me Bae T2",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 238108,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "El Ministerio del Tiempo T3",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 62099,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 3
+        },
+        {
+          "titulo": "El Ministerio del Tiempo T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 62099,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "El Ministerio del Tiempo T2",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 62099,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "La huella del crimen T2",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 68381,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "La huella del crimen T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 68381,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "La huella del crimen T3",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 68381,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 3
+        },
+        {
+          "titulo": "El internado T3",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 4743,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 3
+        },
+        {
+          "titulo": "El internado T6",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 4743,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 6
+        },
+        {
+          "titulo": "El internado T4",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 4743,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 4
+        },
+        {
+          "titulo": "El internado T2",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 4743,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "El internado T5",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 4743,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 5
+        },
+        {
+          "titulo": "El internado T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 4743,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "El internado T7",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 4743,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 7
+        },
+        {
+          "titulo": "Asesinatos en la montaña T1",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 84971,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "4 estrellas T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 225005,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "4 estrellas T2",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 225005,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 2
+        },
+        {
+          "titulo": "4 estrellas T3",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 225005,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 3
+        },
+        {
+          "titulo": "ENA. La reina Victoria Eugenia T1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 238346,
+          "alta_catalogo": "2026-12-17",
+          "temporada": 1
+        },
+        {
+          "titulo": "Futurama T12",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 615,
+          "alta_catalogo": "2026-12-16",
+          "temporada": 12
+        },
+        {
+          "titulo": "Tracker T1",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 211288,
+          "alta_catalogo": "2026-12-15",
+          "temporada": 1
+        },
+        {
+          "titulo": "Flemming T2",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 41037,
+          "alta_catalogo": "2026-12-14",
+          "temporada": 2
+        },
+        {
+          "titulo": "Bright Minds T7",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 88384,
+          "alta_catalogo": "2026-12-14",
+          "temporada": 7
+        },
+        {
+          "titulo": "Patricio es la estrella T6",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 126824,
+          "alta_catalogo": "2026-12-14",
+          "temporada": 6
         }
       ],
       "cine": [
@@ -53,7 +642,1590 @@
           "titulo": "Ray Gunn",
           "plataforma": "Netflix",
           "notas": {},
-          "media": null
+          "media": null,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "La mujer sin nombre",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1337438,
+          "alta_catalogo": "2026-12-20"
+        },
+        {
+          "titulo": "Marsupilami",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1145899,
+          "alta_catalogo": "2026-12-20"
+        },
+        {
+          "titulo": "Mickey: Solo en casa",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1715686,
+          "alta_catalogo": "2026-12-20"
+        },
+        {
+          "titulo": "Coolie No. 1",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 614179,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "La travesía",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 646106,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Greatest Cartoons of the Golden Era Vol. 3",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1320531,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "En la Olla",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1710023,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Pedro Ruminot: vengan de a uno",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1387496,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "The 1975 'At Their Very Best' Live from Madison Square Garden",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1045158,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Alison Mandel: Sugarmami",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1403766,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "La confesión",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 60859,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Derecho a morir",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 285682,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "En el filo de la duda",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 2887,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "El pequeño Lord",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 38602,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Dear God No!",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 89403,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Passages",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 898673,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Control",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 5708,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Ikaw Lang Ang Mahal",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 968369,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "The Trouble with Declan",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1593324,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Among Ravens",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 274480,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Chasing Butterflies",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 29758,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "The Girl on the Pier",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 416905,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "3 noches en el desierto",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 275696,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Carlos Monzón, el segundo juicio",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 371364,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "2/11: Día de los Muertos",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 554074,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Jolsobi",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 882847,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Por amor a Rosana",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 65889,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Marianela & el cadáver",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1382163,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "The Boy",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 321258,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Save The Mothers",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 938542,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "ಮೃತ್ಯುದೇವತೆ",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1756890,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Interludio",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 511221,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Chitrakut",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 972675,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "La Espada de Luz de Luna y el León de Jade",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 82979,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "கார்மேனி செல்வம்",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1536911,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Another Day in America",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1244868,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Softness of Bodies",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 510656,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Amor a fuego lento",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1426126,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Para Kang Papa Mo",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1194590,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Hékate",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 889888,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Danza macabra",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 126022,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Lo mejor de mí",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 239571,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Miracle in Cell No. 7",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 638240,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "La larga vida de los recuerdos",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1067827,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Tu Kaun Mein Khamkha",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1725836,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Si hoy es martes, esto es Bélgica",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 11643,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Están todos bien",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 45799,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "The Three Urns",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1628323,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Suburbios del alma",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1386687,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Crack House",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 50295,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Revirginized",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 848498,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Los Super Guardaespaldas",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 18735,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Darker Shades of Summer",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 981344,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Darker Shades of Elise",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 448358,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Soldado de fortuna",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 3513,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Death of a Vlogger",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 614196,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Jobs",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 115782,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Killer Rose",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 817686,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "El protector (Homefront)",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 204082,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Lo siniestro",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 414145,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "65",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 700391,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Hangar rojo",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1563588,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Territorio salvaje",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1279493,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "Una batalla tras otra",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1054867,
+          "alta_catalogo": "2026-12-19"
+        },
+        {
+          "titulo": "A fuego",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1567195,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Dune",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 438631,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Kung Fu Panda 2",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 49444,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Evangelion: 2.0 You Can (Not) Advance",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 22843,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Evangelion: 3.0 You Can (Not) Redo",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 75629,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Felicidades",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1619544,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Evangelion: 3.0+1.01 Thrice Upon a Time",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 283566,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Evangelion: 1.0 You Are (Not) Alone",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 15137,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Kung Fu Panda",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 9502,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "La cena de los idiotas",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 38778,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "20.000 especies de abejas",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1053600,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Cerrar los ojos",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 997294,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Echoes from the Midnight Mansion",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1573791,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "As bestas",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 848685,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "El fiscal",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1128650,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Show Me What You Got",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 643454,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "El ojo del tigre",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 27271,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Love Steaks",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 239030,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "CODA: Los sonidos del silencio",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 776503,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Despierta la furia",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 637649,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Joker",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 475557,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Las aventuras de Tintín: El secreto del unicornio",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 17578,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "The Last Hail Mary",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1647555,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "En mar abierto",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1127384,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Kung Fu Panda 3",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 140300,
+          "alta_catalogo": "2026-12-18"
+        },
+        {
+          "titulo": "Boost",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 391484,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Eco",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1708899,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "11-11-11",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 51248,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La maniobra de la tortuga",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 820427,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Blancanieves (Mirror, Mirror)",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 62764,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Magnolia",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 334,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Hotel Transilvania",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 76492,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Hotel Transilvania 2",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 159824,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Power-Man: The High Flyer",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1362818,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Madre",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 594692,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "The Town: Ciudad de ladrones",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 23168,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Amigos",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1239655,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "El crucero de los ladrones",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1417487,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Time Teens: The Beginning",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 316009,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "El diario de Noa",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 11036,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Stranger Things: Fireplace",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1594337,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "유병재: B의 농담",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 542691,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Paddington: Aventura en la selva",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 516729,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "El bosque de los suicidios",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 329440,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "The Shop at Sly Corner",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1013463,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "El azote",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 499167,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La decisión (En nombre del amor)",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 330483,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Orgullo + Prejuicio + Zombis",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 58431,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Acoso Implacable",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 49237,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Domino: Battle of the Bones",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 839017,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Taxi 3",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 2334,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Taxi 2",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 2332,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Taxi 4",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 2335,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Un trabajo y una película",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 746356,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "The Arbors",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 695452,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Historias mínimas",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 51378,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Utolér",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 338154,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Mad Max: Furia en la carretera",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 76341,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Runner Runner",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 146238,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "¡Ay, mamá!",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1363988,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Viene y va",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 947502,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La quinta ola",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 299687,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Academia de gladiadores: la película",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 347910,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Mis dobles, mi mujer y yo",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 9304,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Barbarian",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 913290,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "U2 Touch Down",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1849616,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Hawaiian Gardens",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 931836,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Salidos de cuentas",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 41733,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Het einde van de reis",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 708015,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Code Geass: Lelouch of the Rebellion I — Initiation",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 477776,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Colmillos del Bayou",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1407861,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Submission",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 414454,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Contra",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 664698,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La última carga",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 42193,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Am Ende das Licht",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1133983,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "El asesinato de Jesse James por el cobarde Robert Ford",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 4512,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Los juicios de Nuremberg",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 816844,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Hermanos del viento",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 378373,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Operación: Huracán",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 430040,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Retribution",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 762430,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Saint-Exupéry",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1056652,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Alma, un sueño musical",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1829070,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Point Break (Sin límites)",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 257088,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "The Holdout",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1826084,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Unlikely Harmony",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1690822,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Filtered",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 824698,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Casa de sudor y lágrimas",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 539489,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Los pequeños amores",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1088851,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Matusalén",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1074054,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Kalebegiak",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 416586,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La estrella azul",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1160878,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Tierra firme",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 444288,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Mamífera",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1229955,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Chavalas",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 793153,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Cinco lobitos",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 835504,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Sevillanas de Brooklyn",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 793158,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "No mires a los ojos",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 939899,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Cuerpo abierto",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1023156,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La hija",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 661931,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La llamada",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 426338,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Influencer",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1829058,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Acto de valor",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 75674,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La ternura",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1053996,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Psiconautas, los niños olvidados",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 361705,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Cuban Fury",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 201086,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Navidad en Baltimore",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1421990,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Hidden Truths",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1403311,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Buscando a Coque",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1196366,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Una canción para Navidad",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 489755,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La llave de Shaolin",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 44924,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Los chicos de al lado",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 22323,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Yo, Frankenstein",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 100241,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Extinction",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 338676,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Destino: Titán",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 916728,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Cerdita",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 848058,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Dr. Rictus",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 37527,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "El cuervo",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 957452,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "The Cove",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 796759,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "The Canvas",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1796328,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La Maldición de la Monja",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 545612,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Joe, el implacable",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 6474,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "El bibliotecario: En busca de la lanza perdida",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 14207,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Abajo el amor",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 10720,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Llenos de gracia",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 954748,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Gold, la gran estafa",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 334524,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Breed",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1114909,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Senderos de gloria",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 975,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La casa del río",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 451422,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Los amigos de Peter",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 11790,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "La trampa",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1844,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Annie Hall",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 703,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "போர்",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1443674,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "007 al servicio secreto de su Majestad",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 668,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Operación Trueno",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 660,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Rocky II",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 1367,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Joker: Folie à Deux",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 889737,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Non-Stop (Sin escalas)",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 225574,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Transsiberian",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 6687,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "No es país para viejos",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 6977,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Un equipo de campeones",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1620662,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Otras vacaciones desastrosas",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1780021,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Misión: Imposible - Sentencia final",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 575265,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Dulce Destino",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 1559982,
+          "alta_catalogo": "2026-12-17"
+        },
+        {
+          "titulo": "Dentro del laberinto",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 13597,
+          "alta_catalogo": "2026-12-16"
+        },
+        {
+          "titulo": "Alguien voló sobre el nido del cuco",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 510,
+          "alta_catalogo": "2026-12-16"
+        },
+        {
+          "titulo": "The Informer",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 466081,
+          "alta_catalogo": "2026-12-16"
+        },
+        {
+          "titulo": "California Schemin'",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1193550,
+          "alta_catalogo": "2026-12-16"
+        },
+        {
+          "titulo": "El diario de Greg en Navidad: Volando voy",
+          "plataforma": "Disney+",
+          "media": null,
+          "tmdb_id": 1519780,
+          "alta_catalogo": "2026-12-16"
+        },
+        {
+          "titulo": "Ghost Rider: Espíritu de venganza",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 71676,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Una casa de locos en Navidad: ¿has sido bueno?",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1478406,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Sugar",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1446563,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Cartas de amor de mi abuela",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1671548,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Ultra Todo",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1778418,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Malecón",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1215465,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Ahora o nunca",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 7350,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Flipped",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 43949,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Cortocircuito 2",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 11966,
+          "alta_catalogo": "2026-12-15"
+        },
+        {
+          "titulo": "Invictus",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 22954,
+          "alta_catalogo": "2026-12-14"
+        },
+        {
+          "titulo": "El último hombre... vivo",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 11234,
+          "alta_catalogo": "2026-12-14"
+        },
+        {
+          "titulo": "El demonio vestido de azul",
+          "plataforma": "Netflix",
+          "media": null,
+          "tmdb_id": 8512,
+          "alta_catalogo": "2026-12-14"
+        },
+        {
+          "titulo": "Asesinato en la 3ª planta",
+          "plataforma": "Movistar Plus+",
+          "media": null,
+          "tmdb_id": 1471224,
+          "alta_catalogo": "2026-12-14"
+        },
+        {
+          "titulo": "Mississippi Masala",
+          "plataforma": "Prime Video",
+          "media": null,
+          "tmdb_id": 41791,
+          "alta_catalogo": "2026-12-14"
         }
       ]
     }
