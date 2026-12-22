@@ -29,7 +29,34 @@ class RatingsTest(unittest.TestCase):
         self.assertEqual(rows[1]["media"], 8)
         fetch.assert_called_once()
         lookup.assert_called_once_with("tt1234567", "test")
-        rows[1]["ratings_date"] = "2000-01-01"
+        for row in rows:
+            row["ratings_dates"]["omdb"] = "2000-01-01"
         lookup.side_effect = TimeoutError
-        enrich(snapshots, snapshots)
+        self.assertEqual(enrich(snapshots, snapshots), "partial")
         self.assertEqual(rows[0]["notas"]["rt"], 90)
+        self.assertEqual(rows[0]["ratings_dates"]["omdb"], "2000-01-01")
+        fetch.assert_called_once()
+        self.assertEqual(lookup.call_count, 2)
+
+    @patch.dict(os.environ, OMDB_API_KEY="test")
+    @patch("ratings.omdb", return_value={"imdb": 8, "rt": None, "mc": 70})
+    @patch("ratings.fetch_json", side_effect=RuntimeError)
+    def test_external_independent_of_tmdb(self, fetch, lookup):
+        row = {"tmdb_id": 1, "imdb_id": "tt1234567", "notas": {"tmdb": 6}}
+        snapshots = [{"series": [row], "cine": []}]
+        self.assertEqual(enrich(snapshots, []), "partial")
+        self.assertEqual(row["media"], 7)
+        self.assertEqual(row["ratings_dates"]["tmdb"], "")
+        self.assertTrue(row["ratings_dates"]["omdb"])
+        lookup.assert_called_once()
+
+    @patch.dict(os.environ, OMDB_API_KEY="")
+    @patch("ratings.fetch_json", return_value={"imdb_id": "tt1234567", "vote_average": 9, "vote_count": 1})
+    def test_missing_omdb_key_not_fresh(self, fetch):
+        row = {"tmdb_id": 1}
+        snapshots = [{"series": [], "cine": [row]}]
+        self.assertEqual(enrich(snapshots, []), "partial")
+        self.assertEqual(row["media"], 9)
+        self.assertEqual(row["ratings_dates"]["omdb"], "")
+
+

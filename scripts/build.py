@@ -10,7 +10,7 @@ import unicodedata
 from zoneinfo import ZoneInfo
 from fetch_tmdb import fetch_json, eligible, tv_details
 from pathlib import Path
-from ratings import enrich
+from ratings import enrich, imdb_id
 
 path = Path("data/estrenos.json")
 platforms = {"Netflix", "Movistar Plus+", "Disney+", "Prime Video"}
@@ -44,10 +44,17 @@ def norm(title):
 
 def add_row(snapshot, field, entry):
     for row in snapshot[field]:
-        same_id = row.get("tmdb_id") is not None and row.get("tmdb_id") == entry.get("tmdb_id") and row.get("temporada") == entry.get("temporada")
-        if row["plataforma"] == entry["plataforma"] and (same_id or norm(row["titulo"]) == norm(entry["titulo"])):
+        ids = str(row.get("tmdb_id", "")), str(entry.get("tmdb_id", ""))
+        same_season = row.get("temporada") == entry.get("temporada")
+        # A match by title is safe only when at least one entry lacks an ID.
+        same_title = norm(row["titulo"]) == norm(entry["titulo"])
+        same_identity = ids[0] == ids[1] if all(i.isdecimal() for i in ids) else same_title
+        if row["plataforma"] == entry["plataforma"] and same_identity and same_season:
+            for field_name in ("tmdb_id", "imdb_id", "fecha", "origen"):
+                if not row.get(field_name) and entry.get(field_name):
+                    row[field_name] = entry[field_name]
             if entry.get("alta_catalogo"):
-                row["alta_catalogo"] = entry["alta_catalogo"]
+                row["alta_catalogo"] = min(row.get("alta_catalogo") or entry["alta_catalogo"], entry["alta_catalogo"])
             return False
     snapshot[field].append(entry)
     return True
@@ -59,16 +66,30 @@ def streaming_changes(api_key, since):
               "output_language": "es", "order_direction": "desc"}
     rows = []
     partial = False
+    successful_pages = 0
     for kind in ("show", "season"):
         cursor = None
+        cursors = set()
         for _ in range(PAGE_LIMIT):
             query = urllib.parse.urlencode({**params, "item_type": kind, **({"cursor": cursor} if cursor else {})})
             request = urllib.request.Request("https://api.movieofthenight.com/v4/changes?" + query,
                                              headers={"X-API-Key": api_key, "Accept": "application/json"})
-            with urllib.request.urlopen(request, timeout=30) as resp:
-                response = json.load(resp)
-            shows = response["shows"]
-            for change in response["changes"]:
+            try:
+                with urllib.request.urlopen(request, timeout=30) as resp:
+                    response = json.load(resp)
+                shows = response["shows"]
+                changes = response["changes"]
+                has_more = response["hasMore"]
+            except urllib.error.HTTPError as error:
+                print("Streaming Availability", kind, "HTTP", error.code)
+                partial = True
+                break
+            except (OSError, ValueError, KeyError, TypeError):
+                print("Streaming Availability", kind, "page unavailable")
+                partial = True
+                break
+            successful_pages += 1
+            for change in changes:
                 if change.get("changeType") != "new" or change.get("streamingOptionType") != "subscription":
                     continue
                 source = SERVICES.get(change.get("service", {}).get("id"))
@@ -81,21 +102,28 @@ def streaming_changes(api_key, since):
                     continue
                 media = "tv" if show.get("showType") == "series" else "movie" if show.get("showType") == "movie" else None
                 ident = str(show.get("tmdbId", "")).split("/")[-1]
-                if not media or not ident.isdigit():
+                external = imdb_id(show.get("imdbId"))
+                if not media or (not ident.isdigit() and not external):
                     continue
                 if {"documentary", "news", "reality", "talk"} & {g.get("id") for g in show.get("genres", [])}:
                     continue
                 season = change.get("season") if kind == "season" else None
                 if kind == "season" and (media != "tv" or not isinstance(season, int) or season < 1):
                     continue
-                rows.append((day, source, media, int(ident), season))
-            if not response["hasMore"]:
+                rows.append((day, source, media, int(ident) if ident.isdigit() else None, season, external))
+            if not has_more:
                 break
             cursor = response.get("nextCursor")
-            if not cursor:
-                raise ValueError("Missing cursor")
+            if not cursor or cursor in cursors:
+                print("Streaming Availability", kind, "invalid pagination cursor")
+                partial = True
+                break
+            cursors.add(cursor)
         else:
+            print("Streaming Availability", kind, "page limit reached:", PAGE_LIMIT)
             partial = True
+    if not successful_pages:
+        raise ValueError("No streaming pages obtained")
     return rows, partial
 
 def supplement(current, history, old):
@@ -122,8 +150,27 @@ def supplement(current, history, old):
     count = 0
     seen = set()
     metadata = {}
-    season_events = {(day, platform, media, ident) for day, platform, media, ident, season in rows if season is not None}
-    for day, platform, media, ident, season in rows:
+    # Resolve a title by its exact IMDb ID when the streaming source lacks a TMDB ID.
+    resolved = {}
+    normalised = []
+    for day, platform, media, ident, season, external in rows:
+        if ident is None:
+            lookup = (media, external)
+            if lookup not in resolved:
+                try:
+                    matches = fetch_json(f"/find/{external}", {"external_source": "imdb_id"})
+                    candidates = matches.get("tv_results" if media == "tv" else "movie_results", [])
+                    resolved[lookup] = candidates[0]["id"] if len(candidates) == 1 else None
+                except (RuntimeError, ValueError, KeyError, TypeError):
+                    resolved[lookup] = None
+            ident = resolved[lookup]
+            if ident is None:
+                partial = True
+                continue
+        normalised.append((day, platform, media, ident, season, external))
+    season_events = {(day, platform, media, ident) for day, platform, media, ident, season, external in normalised if season is not None}
+    metadata_failures = 0
+    for day, platform, media, ident, season, external in sorted(normalised, key=lambda row: row[0]):
         event = (week_for(day), platform, media, ident, season)
         if event in seen or (media == "tv" and season is None and (day, platform, media, ident) in season_events):
             continue
@@ -140,12 +187,15 @@ def supplement(current, history, old):
                 continue
         except (RuntimeError, ValueError, KeyError, TypeError):
             partial = True
+            metadata_failures += 1
             continue
         if season is not None:
             title += f" T{season}"
         field = "series" if media == "tv" else "cine"
         entry = {"titulo": title, "plataforma": platform, "media": None, "tmdb_id": ident,
                  "alta_catalogo": day.isoformat()}
+        if external:
+            entry["imdb_id"] = external
         if season is not None:
             entry["temporada"] = season
         week = event[0]
@@ -153,22 +203,28 @@ def supplement(current, history, old):
             continue
         target = current if week == current["semana"] else history.setdefault(week, {"semana": week, "series": [], "cine": []})
         count += add_row(target, field, entry)
-    print("Streaming Availability:", count, "additional titles;", "partial" if partial else "complete query")
+    print("Streaming Availability:", count, "additional titles;", len(rows), "events;",
+          metadata_failures, "metadata failures;", "partial" if partial else "complete query")
     return "partial" if partial else "ok"
 
-current = validate(json.loads(path.read_text(encoding="utf-8")))
-previous = subprocess.run(["git", "show", "HEAD:data/estrenos.json"], capture_output=True, text=True, encoding="utf-8")
-history = {}
-old_snapshots = []
-if previous.returncode == 0:
-    old = json.loads(previous.stdout)
-    for snapshot in [*old.get("historico", []), old]:
-        snapshot = validate(snapshot)
-        old_snapshots.append(snapshot)
-        if snapshot["semana"] < current["semana"]:
-            history[snapshot["semana"]] = snapshot
-current["streaming_status"] = supplement(current, history, old_snapshots)
-current["historico"] = [history[week] for week in sorted(history)]
-enrich([current, *current["historico"]], old_snapshots)
-path.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print("Catalogue validated:", current["semana"], len(current["series"]), "series,", len(current["cine"]), "movies")
+def main():
+    current = validate(json.loads(path.read_text(encoding="utf-8")))
+    previous = subprocess.run(["git", "show", "HEAD:data/estrenos.json"], capture_output=True, text=True, encoding="utf-8")
+    history = {}
+    old_snapshots = []
+    if previous.returncode == 0:
+        old = json.loads(previous.stdout)
+        for snapshot in [*old.get("historico", []), old]:
+            snapshot = validate(snapshot)
+            old_snapshots.append(snapshot)
+            if snapshot["semana"] < current["semana"]:
+                history[snapshot["semana"]] = snapshot
+    current["streaming_status"] = supplement(current, history, old_snapshots)
+    current["historico"] = [history[week] for week in sorted(history)]
+    current["ratings_status"] = enrich([current, *current["historico"]], old_snapshots)
+    path.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Catalogue validated:", current["semana"], len(current["series"]), "series,", len(current["cine"]), "movies")
+
+
+if __name__ == "__main__":
+    main()
