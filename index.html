@@ -94,6 +94,7 @@
           <input type="file" id="backupJsonFile" accept=".json,application/json" class="hidden" />
         </div>
 
+        <p id="catalogueStatus" class="text-[11px] text-slate-400" role="status"></p>
         <!-- Navegación por pestañas / periodos -->
         <nav class="flex items-center gap-1 bg-cinema-surface p-1 rounded-xl border border-cinema-border overflow-x-auto">
           <button data-tab="semana" class="tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold transition">
@@ -397,6 +398,63 @@
       }
     }
 
+    // El catálogo público se combina con las notas locales, nunca las reemplaza.
+    const ORIGINAL_WEEK = '2026-12-14 a 2026-12-20';
+    const WEEK_PATTERN = /^\d{4}-\d{2}-\d{2} a \d{4}-\d{2}-\d{2}$/;
+    function itemWeek(item) {
+      return WEEK_PATTERN.test(item.week || '') ? item.week : (item.period === 'semana' || item.id.startsWith('w-') ? ORIGINAL_WEEK : '');
+    }
+    function periodText(item) { return itemWeek(item) || 'Noviembre 2026'; }
+    function catalogueKey(type, platform, title, week) {
+      return [type, platform, title.normalize('NFKC').trim().toLocaleLowerCase('es'), week].join('|');
+    }
+    function mergeCatalogue(existing, payload) {
+      if (!payload || !WEEK_PATTERN.test(payload.semana || '')) throw new Error('Fecha inválida');
+      const snapshots = [...(Array.isArray(payload.historico) ? payload.historico : []), payload];
+      const result = existing.map(item => ({...item, week: itemWeek(item)}));
+      const latest = [payload.semana, ORIGINAL_WEEK, ...result.map(item => item.week)].sort().pop();
+      const byKey = new Map(result.map(item => [catalogueKey(item.type, item.platform, [item.title,item.tag].filter(Boolean).join(' '), item.week),item]));
+      const ids = new Set(result.map(item => item.id));
+      for (const snapshot of snapshots) {
+        if (!WEEK_PATTERN.test(snapshot.semana || '')) throw new Error('Fecha inválida');
+        for (const [field,type] of [['series','serie'],['cine','cine']]) {
+          if (!Array.isArray(snapshot[field])) throw new Error('Catálogo inválido');
+          for (const entry of snapshot[field]) {
+            if (!entry || typeof entry.titulo !== 'string' || !entry.titulo.trim() || !PLATFORMS.includes(entry.plataforma)) throw new Error('Título inválido');
+            const key = catalogueKey(type, entry.plataforma, entry.titulo, snapshot.semana);
+            if (byKey.has(key)) continue;
+            const id = 'auto-' + Array.from(new TextEncoder().encode(key), b=>b.toString(16).padStart(2,'0')).join('');
+            if (ids.has(id)) continue;
+            const score = (v,max) => typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= max ? v : null;
+            const row = {id, week:snapshot.semana, period:'noviembre', type, platform:entry.plataforma, title:entry.titulo.trim(), tag:'', imdb:score(entry.notas?.imdb,10), rt:score(entry.notas?.rt,100), mc:score(entry.notas?.mc,100), note:''};
+            result.push(row); byKey.set(key,row); ids.add(id);
+          }
+        }
+      }
+      for (const item of result) item.period = item.week === latest ? 'semana' : 'noviembre';
+      return {data:result, week:latest};
+    }
+    let catalogueWeek = '';
+    function updateWeekLabels() {
+      const week = [catalogueWeek, ORIGINAL_WEEK, ...state.data.map(itemWeek)].sort().pop();
+      document.querySelector('[data-tab="semana"]').textContent = 'Última semana (' + week + ')';
+      document.querySelector('[data-tab="noviembre"]').textContent = 'Histórico';
+    }
+    async function refreshCatalogue() {
+      const label = document.getElementById('catalogueStatus');
+      label.textContent = 'Consultando catálogo semanal…';
+      try {
+        const response = await fetch('https://raw.githubusercontent.com/perappsia-droid/Estrenes/main/data/estrenos.json', {cache:'no-store', signal:AbortSignal.timeout(15000)});
+        if (!response.ok) throw new Error('Catálogo no disponible');
+        const merged = mergeCatalogue(state.data, await response.json());
+        state.data = merged.data; catalogueWeek = merged.week;
+        saveData(); render();
+        label.textContent = 'Catálogo TMDB: ' + catalogueWeek + ' · Puede no incluir todas las incorporaciones a plataformas.';
+      } catch (error) {
+        label.textContent = 'Catálogo guardado en el dispositivo · No se pudo consultar la actualización.';
+      }
+    }
+
     function computeAverage(item) {
       const vals = [];
       if (item.imdb !== null && item.imdb !== '' && !isNaN(item.imdb)) vals.push(Number(item.imdb));
@@ -530,6 +588,7 @@
                 <div class="flex items-baseline flex-wrap gap-x-1.5 gap-y-0.5 leading-tight">
                   <span class="text-xs font-semibold text-slate-100 group-hover:text-amber-300 transition truncate">${escapeHtml(item.title)}</span>
                   ${item.tag ? `<span class="text-[10px] font-medium text-slate-400">(${escapeHtml(item.tag)})</span>` : ''}
+                  ${item.period === 'noviembre' ? `<span class="text-[10px] text-slate-400">${periodText(item)}</span>` : ''}
                 </div>
                 ${(sources || item.note) ? `
                   <div class="text-[10px] text-slate-400 leading-tight mt-0.5 flex flex-wrap items-center gap-x-1.5">
@@ -612,7 +671,7 @@
           const st = PLATFORM_STYLES[item.platform];
           const sources = formatSources(item);
           const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}`;
-          const periodLabel = item.period === 'semana' ? '14–20 Dic' : 'Nov 2026';
+          const periodLabel = periodText(item);
 
           return `
             <button type="button" data-edit-id="${item.id}" class="item-row w-full text-left px-3 py-2 rounded-xl bg-cinema-bg/70 border border-cinema-border/80 flex items-center justify-between gap-2.5">
@@ -685,6 +744,7 @@
     }
 
     function render() {
+      updateWeekLabels();
       renderTabsAndFilters();
       const viewListings = document.getElementById('viewListings');
       const viewRanking = document.getElementById('viewRanking');
@@ -722,7 +782,7 @@
       badge.className = `text-[10px] font-bold px-2 py-0.5 rounded-full ${PLATFORM_STYLES[item.platform].badge}`;
 
       document.getElementById('modalMetaBadge').textContent =
-        `${item.type === 'serie' ? 'Serie' : 'Cine'} · ${item.period === 'semana' ? '14–20 Dic 2026' : 'Noviembre 2026'}${item.tag ? ' · ' + item.tag : ''}`;
+        `${item.type === 'serie' ? 'Serie' : 'Cine'} · ${periodText(item)}${item.tag ? ' · ' + item.tag : ''}`;
       document.getElementById('modalTitle').textContent = item.title;
 
       document.getElementById('inputImdb').value = item.imdb ?? '';
@@ -787,6 +847,7 @@
       saveData();
       render();
       showToast('Datos originales restaurados');
+      refreshCatalogue();
     }
     document.getElementById('btnReset').addEventListener('click', resetAllData);
     document.getElementById('btnResetDesktop').addEventListener('click', resetAllData);
@@ -851,7 +912,7 @@
       return payload.data.map(item => {
         if (!item || typeof item.id !== 'string' || !/^[a-zA-Z0-9_-]+$/.test(item.id) || ids.has(item.id) || !PLATFORMS.includes(item.platform) || !['semana','noviembre'].includes(item.period) || !['serie','cine'].includes(item.type) || typeof item.title !== 'string' || !item.title.trim() || typeof item.tag !== 'string' || typeof item.note !== 'string') throw new Error('Datos inválidos en la copia.');
         ids.add(item.id);
-        return {id:item.id, period:item.period, type:item.type, platform:item.platform, title:item.title, tag:item.tag, imdb:rating(item.imdb,10), rt:rating(item.rt,100), mc:rating(item.mc,100), note:item.note};
+        return {id:item.id, week:WEEK_PATTERN.test(item.week || '') ? item.week : itemWeek(item), period:item.period, type:item.type, platform:item.platform, title:item.title, tag:item.tag, imdb:rating(item.imdb,10), rt:rating(item.rt,100), mc:rating(item.mc,100), note:item.note};
       });
     }
     document.getElementById('btnBackupJson').addEventListener('click', exportPersonalBackup);
@@ -863,12 +924,13 @@
         const data = validatePersonalBackup(JSON.parse(await file.text()));
         if (!confirm('Restaurar ' + data.length + ' títulos del backup? Se sustituirán los datos actuales. Haz una copia primero si quieres conservarlos.')) return;
         localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
-        state.data = data; render(); showToast('Backup restaurado correctamente');
+        state.data = data; catalogueWeek = ''; render(); showToast('Backup restaurado correctamente'); refreshCatalogue();
       } catch (error) { alert('No se pudo restaurar: ' + error.message); }
     });
 
     // Arranque inicial
     render();
+    refreshCatalogue();
   </script>
 </body>
 </html>
