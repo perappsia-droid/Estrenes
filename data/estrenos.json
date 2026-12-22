@@ -2,9 +2,36 @@
   "semana": "2026-12-21 a 2026-12-27",
   "series": [
     {
-      "titulo": "Fixer Upper: Chip Bought a Mansion",
-      "plataforma": "Movistar Plus+",
-      "media": null
+      "titulo": "Emily en París T6",
+      "plataforma": "Netflix",
+      "media": null,
+      "tmdb_id": 82596,
+      "temporada": 6,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Los crímenes de Åre T2",
+      "plataforma": "Netflix",
+      "media": null,
+      "tmdb_id": 224021,
+      "temporada": 2,
+      "fecha": "2026-12-27"
+    },
+    {
+      "titulo": "Disney Twisted-Wonderland: La serie T2",
+      "plataforma": "Disney+",
+      "media": null,
+      "tmdb_id": 136342,
+      "temporada": 2,
+      "fecha": "2026-12-23"
+    },
+    {
+      "titulo": "Lisbon Noir T2",
+      "plataforma": "Prime Video",
+      "media": null,
+      "tmdb_id": 293940,
+      "temporada": 2,
+      "fecha": "2026-12-21"
     }
   ],
   "cine": [],
