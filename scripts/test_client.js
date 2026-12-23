@@ -26,3 +26,30 @@ const removed = sandbox.merge(renamed,{...payload,cine:[]}).data;
 assert.equal(removed.length,1);
 assert.equal(removed[0].note,'Personal');
 console.log('Client: identity, duplicates, personal notes, averages and legacy migration verified');
+
+const statusLabel = {textContent:''};
+const calls = [];
+Object.assign(sandbox, {
+  URL, AbortSignal,
+  window:{location:{href:'https://perappsia-droid.github.io/Estrenes/'}},
+  document:{getElementById:()=>statusLabel},
+  state:{data:[original]},
+  saveData:()=>{}, render:()=>{},
+  fetch:async url=>{
+    calls.push(url);
+    return {ok:calls.length===2, json:async()=>payload};
+  }
+});
+vm.runInContext('let catalogueWeek = "";\n' +
+  html.slice(html.indexOf("    async function refreshCatalogue"), html.indexOf("    function readScores")) +
+  '\nthis.refresh=refreshCatalogue;', sandbox);
+(async ()=>{
+  await sandbox.refresh();
+  assert.equal(calls.length,2);
+  assert.ok(calls[0].startsWith('https://perappsia-droid.github.io/Estrenes/data/estrenos.json?v='));
+  assert.ok(calls[1].startsWith('https://raw.githubusercontent.com/perappsia-droid/Estrenes/main/data/estrenos.json?v='));
+  assert.equal(sandbox.state.data.length,2);
+  assert.equal(sandbox.state.data[0].note,'Personal');
+  assert.match(statusLabel.textContent,/Catálogo:/);
+  console.log('Client: deployed catalogue preferred, raw fallback and personal notes verified');
+})().catch(error=>{console.error(error);process.exitCode=1;});

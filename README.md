@@ -5,7 +5,8 @@ El dilluns a les 07:00 UTC, GitHub Actions obté el catàleg de TMDB i Movie of 
 
 La mitjana sobre 10 combina les fonts disponibles amb el mateix pes. RT és el percentatge de crítiques positives. RT i Metacritic es divideixen per deu. Les notes automàtiques de sèries són globals. Cada correcció local té prioritat fins que es buida el camp. Les còpies anteriors continuen sent compatibles.
 
-Les altes es dedupliquen per plataforma, identificador TMDB i temporada; el títol només serveix de recurs quan falta l'identificador. La interfície migra les dades locals i manté les notes manuals, fins i tot si canvia el títol del catàleg.
+Les altes es dedupliquen per plataforma, identificador TMDB i temporada; el títol només serveix de recurs quan falta l'identificador. Els registres antics sense identificador que coincideixen amb una temporada es fusionen i les notes històriques es mantenen separades. La web prioritza el JSON de la mateixa publicació i, si falla, consulta el de GitHub. La interfície migra les dades locals i manté les notes manuals, fins i tot si canvia el títol del catàleg.
 
 Proves locals sense claus, des de l'arrel del repositori: `python -m unittest discover -s scripts` i `node scripts/test_client.js`.
+
 

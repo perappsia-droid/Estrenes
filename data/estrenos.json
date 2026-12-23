@@ -551,10 +551,24 @@
           "titulo": "Blue Lights T4",
           "plataforma": "Movistar Plus+",
           "notas": {
+            "tmdb": 7.629,
+            "imdb": 8.2,
+            "rt": null,
+            "mc": null
+          },
+          "media": 7.9,
+          "alta_catalogo": "2026-12-16",
+          "notas_historicas": {
             "rt": 89
           },
-          "media": 8.9,
-          "alta_catalogo": "2026-12-16"
+          "ratings_date": "2026-12-23",
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": "2026-12-23"
+          },
+          "tmdb_id": 218344,
+          "imdb_id": "tt14466018",
+          "temporada": 4
         },
         {
           "titulo": "Los casos de Susan Ryeland T3",
@@ -1635,26 +1649,6 @@
             "tmdb": "2026-12-22",
             "omdb": "2026-12-22"
           }
-        },
-        {
-          "titulo": "Blue Lights T4",
-          "plataforma": "Movistar Plus+",
-          "media": 7.9,
-          "tmdb_id": 218344,
-          "alta_catalogo": "2026-12-16",
-          "imdb_id": "tt14466018",
-          "temporada": 4,
-          "notas": {
-            "tmdb": 7.629,
-            "imdb": 8.2,
-            "rt": null,
-            "mc": null
-          },
-          "ratings_dates": {
-            "tmdb": "2026-12-23",
-            "omdb": "2026-12-23"
-          },
-          "ratings_date": "2026-12-23"
         }
       ],
       "cine": [

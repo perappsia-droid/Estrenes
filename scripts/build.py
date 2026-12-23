@@ -27,7 +27,11 @@ def validate(catalogue):
         for item in catalogue[key]:
             if not isinstance(item["titulo"], str) or not item["titulo"].strip() or item["plataforma"] not in platforms:
                 raise ValueError("Invalid title or platform")
-    return {key: catalogue[key] for key in ("semana", "series", "cine")}
+    canonical = {"semana": catalogue["semana"], "series": [], "cine": []}
+    for key in ("series", "cine"):
+        for item in catalogue[key]:
+            add_row(canonical, key, dict(item))
+    return canonical
 
 # Add confirmed subscription catalogue additions from Movie of the Night.
 # Do not store raw responses, links, or API keys.
@@ -45,12 +49,24 @@ def norm(title):
 def add_row(snapshot, field, entry):
     for row in snapshot[field]:
         ids = str(row.get("tmdb_id", "")), str(entry.get("tmdb_id", ""))
-        same_season = row.get("temporada") == entry.get("temporada")
         # A match by title is safe only when at least one entry lacks an ID.
         same_title = norm(row["titulo"]) == norm(entry["titulo"])
-        same_identity = ids[0] == ids[1] if all(i.isdecimal() for i in ids) else same_title
-        if row["plataforma"] == entry["plataforma"] and same_identity and same_season:
-            for field_name in ("tmdb_id", "imdb_id", "fecha", "origen"):
+        both_ids = all(i.isdecimal() for i in ids)
+        same_season = row.get("temporada") == entry.get("temporada")
+        # Legacy titles can already contain the season (e.g. "Blue Lights T4")
+        # without an explicit season field. Never combine distinct known seasons.
+        legacy_season = not both_ids and same_title and (row.get("temporada") is None or entry.get("temporada") is None)
+        same_identity = ids[0] == ids[1] if both_ids else same_title
+        if row["plataforma"] == entry["plataforma"] and same_identity and (same_season or legacy_season):
+            if not ids[0].isdecimal() and ids[1].isdecimal() and entry.get("notas"):
+                if row.get("notas"):
+                    row["notas_historicas"] = {**row.get("notas_historicas", {}), **row["notas"]}
+                for field_name in ("notas", "media", "ratings_date", "ratings_dates"):
+                    if field_name in entry:
+                        row[field_name] = entry[field_name]
+            elif ids[0].isdecimal() and not ids[1].isdecimal() and entry.get("notas"):
+                row["notas_historicas"] = {**row.get("notas_historicas", {}), **entry["notas"]}
+            for field_name in ("tmdb_id", "imdb_id", "fecha", "origen", "temporada"):
                 if not row.get(field_name) and entry.get(field_name):
                     row[field_name] = entry[field_name]
             if entry.get("alta_catalogo"):
@@ -228,3 +244,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
