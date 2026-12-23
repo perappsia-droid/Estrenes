@@ -414,12 +414,29 @@
     function catalogueKey(type, platform, title, week) {
       return [type, platform, title.normalize('NFKC').trim().toLocaleLowerCase('es'), week].join('|');
     }
+    function catalogueIdentity(type, platform, tmdbId, season, week) {
+      const id = String(tmdbId ?? '');
+      if (!/^[1-9]\d*$/.test(id)) return '';
+      return [type, platform, 'tmdb', id, type === 'serie' && Number.isInteger(season) && season > 0 ? season : '', week].join('|');
+    }
+    function rowIdentity(item) {
+      return catalogueIdentity(item.type, item.platform, item.tmdbId, item.season, item.week);
+    }
+    function rowTitleKey(item) {
+      return catalogueKey(item.type, item.platform, [item.title,item.tag].filter(Boolean).join(' '), item.week);
+    }
     function mergeCatalogue(existing, payload) {
       if (!payload || !WEEK_PATTERN.test(payload.semana || '')) throw new Error('Fecha inválida');
       const snapshots = [...(Array.isArray(payload.historico) ? payload.historico : []), payload];
       const result = existing.map(item => ({...item, week: itemWeek(item)}));
       const latest = [payload.semana, ORIGINAL_WEEK, ...result.map(item => item.week)].sort().pop();
-      const byKey = new Map(result.map(item => [catalogueKey(item.type, item.platform, [item.title,item.tag].filter(Boolean).join(' '), item.week),item]));
+      const byIdentity = new Map(result.filter(rowIdentity).map(item => [rowIdentity(item), item]));
+      const byTitle = new Map();
+      for (const item of result) {
+        const key = rowTitleKey(item);
+        if (!byTitle.has(key)) byTitle.set(key, []);
+        byTitle.get(key).push(item);
+      }
       const ids = new Set(result.map(item => item.id));
       const available = new Set();
       const validatedWeeks = new Set();
@@ -430,19 +447,35 @@
           if (!Array.isArray(snapshot[field])) throw new Error('Catálogo inválido');
           for (const entry of snapshot[field]) {
             if (!entry || typeof entry.titulo !== 'string' || !entry.titulo.trim() || !PLATFORMS.includes(entry.plataforma)) throw new Error('Título inválido');
-            const key = catalogueKey(type, entry.plataforma, entry.titulo, snapshot.semana);
+            const titleKey = catalogueKey(type, entry.plataforma, entry.titulo, snapshot.semana);
+            const identity = catalogueIdentity(type, entry.plataforma, entry.tmdb_id, entry.temporada, snapshot.semana);
+            const key = identity || titleKey;
             available.add(key);
+            available.add(titleKey);
             const automatic = readScores(entry.notas);
-            if (byKey.has(key)) {
-              const existingRow = byKey.get(key);
+            const titleMatches = byTitle.get(titleKey) || [];
+            const legacy = titleMatches.filter(item => !rowIdentity(item));
+            const existingRow = (identity ? byIdentity.get(identity) : null)
+              || (legacy.length === 1 ? legacy[0] : (!identity && titleMatches.length === 1 ? titleMatches[0] : null));
+            if (existingRow) {
+              if (identity) {
+                existingRow.tmdbId = String(entry.tmdb_id);
+                existingRow.season = Number.isInteger(entry.temporada) ? entry.temporada : null;
+                byIdentity.set(identity, existingRow);
+              }
+              if (rowIdentity(existingRow)) available.add(rowIdentity(existingRow));
               if (entry.notas) existingRow.automatic = automatic;
               if (/^\d{4}-\d{2}-\d{2}$/.test(entry.alta_catalogo || '')) existingRow.alta = entry.alta_catalogo;
               continue;
             }
             const id = 'auto-' + Array.from(new TextEncoder().encode(key), b=>b.toString(16).padStart(2,'0')).join('');
             if (ids.has(id)) continue;
-            const row = {id, week:snapshot.semana, period:'noviembre', type, platform:entry.plataforma, title:entry.titulo.trim(), tag:'', alta:/^\d{4}-\d{2}-\d{2}$/.test(entry.alta_catalogo || '') ? entry.alta_catalogo : '', automatic, imdb:null, rt:null, mc:null, tmdb:null, note:''};
-            result.push(row); byKey.set(key,row); ids.add(id);
+            const row = {id, week:snapshot.semana, period:'noviembre', type, platform:entry.plataforma, title:entry.titulo.trim(), tag:'', alta:/^\d{4}-\d{2}-\d{2}$/.test(entry.alta_catalogo || '') ? entry.alta_catalogo : '', tmdbId:identity ? String(entry.tmdb_id) : '', season:Number.isInteger(entry.temporada) ? entry.temporada : null, automatic, imdb:null, rt:null, mc:null, tmdb:null, note:''};
+            result.push(row);
+            if (identity) byIdentity.set(identity,row);
+            if (!byTitle.has(titleKey)) byTitle.set(titleKey, []);
+            byTitle.get(titleKey).push(row);
+            ids.add(id);
           }
         }
       }
@@ -451,9 +484,9 @@
       const kept = result.filter(item => {
         if (!item.id.startsWith('auto-') || !validatedWeeks.has(item.week)) return true;
         if (item.imdb != null || item.rt != null || item.mc != null || item.tmdb != null || (item.note || '').trim()) return true;
-        return available.has(catalogueKey(item.type, item.platform, [item.title,item.tag].filter(Boolean).join(' '), item.week));
+        return available.has(rowIdentity(item) || rowTitleKey(item));
       });
-      return {data:kept, week:latest, streaming:payload.streaming_status};
+      return {data:kept, week:latest, streaming:payload.streaming_status, ratings:payload.ratings_status};
     }
     let catalogueWeek = '';
     function updateWeekLabels() {
@@ -470,7 +503,7 @@
         const merged = mergeCatalogue(state.data, await response.json());
         state.data = merged.data; catalogueWeek = merged.week;
         saveData(); render();
-        label.textContent = 'Catálogo: ' + catalogueWeek + ' · TMDB/JustWatch' + (merged.streaming === 'ok' ? ' + Movie of the Night' : merged.streaming === 'partial' ? ' + Movie of the Night (consulta parcial)' : ' · Fuente adicional no disponible');
+        label.textContent = 'Catálogo: ' + catalogueWeek + ' · TMDB/JustWatch' + (merged.streaming === 'ok' ? ' + Movie of the Night' : merged.streaming === 'partial' ? ' + Movie of the Night (consulta parcial)' : ' · Fuente adicional no disponible') + (merged.ratings === 'partial' ? ' · Algunas puntuaciones pendientes de actualizar' : '');
       } catch (error) {
         label.textContent = 'Catálogo guardado en el dispositivo · No se pudo consultar la actualización.';
       }
@@ -963,7 +996,7 @@
       return payload.data.map(item => {
         if (!item || typeof item.id !== 'string' || !/^[a-zA-Z0-9_-]+$/.test(item.id) || ids.has(item.id) || !PLATFORMS.includes(item.platform) || !['semana','noviembre'].includes(item.period) || !['serie','cine'].includes(item.type) || typeof item.title !== 'string' || !item.title.trim() || typeof item.tag !== 'string' || typeof item.note !== 'string') throw new Error('Datos inválidos en la copia.');
         ids.add(item.id);
-        return {id:item.id, alta:/^\d{4}-\d{2}-\d{2}$/.test(item.alta || '') ? item.alta : '', week:WEEK_PATTERN.test(item.week || '') ? item.week : itemWeek(item), period:item.period, type:item.type, platform:item.platform, title:item.title, tag:item.tag, imdb:rating(item.imdb,10), rt:rating(item.rt,100), mc:rating(item.mc,100), tmdb:rating(item.tmdb ?? null,10), automatic:readScores(item.automatic), note:item.note};
+        return {id:item.id, tmdbId:/^[1-9]\d*$/.test(String(item.tmdbId ?? '')) ? String(item.tmdbId) : '', season:Number.isInteger(item.season) && item.season > 0 ? item.season : null, alta:/^\d{4}-\d{2}-\d{2}$/.test(item.alta || '') ? item.alta : '', week:WEEK_PATTERN.test(item.week || '') ? item.week : itemWeek(item), period:item.period, type:item.type, platform:item.platform, title:item.title, tag:item.tag, imdb:rating(item.imdb,10), rt:rating(item.rt,100), mc:rating(item.mc,100), tmdb:rating(item.tmdb ?? null,10), automatic:readScores(item.automatic), note:item.note};
       });
     }
     document.getElementById('btnBackupJson').addEventListener('click', exportPersonalBackup);
@@ -985,3 +1018,4 @@
   </script>
 </body>
 </html>
+

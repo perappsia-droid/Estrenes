@@ -1,8 +1,11 @@
 # Estrenes
 Estrenes setmanals
 
-El dilluns a les 07:00 UTC, GitHub Actions obté el catàleg de TMDB i Movie of the Night. El pas de construcció consulta OMDb per identificador IMDb obtingut de TMDB. Els secrets TMDB_API_KEY, STREAMING_API_KEY i OMDB_API_KEY només s'utilitzen a Actions. Les puntuacions es reutilitzen durant sis dies i, si falla OMDb, es conserven les últimes disponibles per al mateix identificador.
+El dilluns a les 07:00 UTC, GitHub Actions obté el catàleg de TMDB i Movie of the Night. El pas de construcció consulta OMDb per identificador IMDb obtingut de TMDB. Els secrets TMDB_API_KEY, STREAMING_API_KEY i OMDB_API_KEY només s'utilitzen a Actions. Les puntuacions de TMDB i OMDb es reutilitzen durant sis dies de manera independent. Si un proveïdor falla, se'n conserven les últimes notes i se'n torna a provar l'actualització en la següent execució. El JSON indica si les puntuacions s'han actualitzat parcialment. Si falta un identificador TMDB en una alta del catàleg, es busca per IMDb (només s'accepta una coincidència inequívoca). Les pàgines ja rebudes es conserven si una altra falla; el límit de consultes no ha augmentat.
 
 La mitjana sobre 10 combina les fonts disponibles amb el mateix pes. RT és el percentatge de crítiques positives. RT i Metacritic es divideixen per deu. Les notes automàtiques de sèries són globals. Cada correcció local té prioritat fins que es buida el camp. Les còpies anteriors continuen sent compatibles.
 
-Proves locals sense claus amb `python -m unittest discover -s scripts`.
+Les altes es dedupliquen per plataforma, identificador TMDB i temporada; el títol només serveix de recurs quan falta l'identificador. La interfície migra les dades locals i manté les notes manuals, fins i tot si canvia el títol del catàleg.
+
+Proves locals sense claus, des de l'arrel del repositori: `python -m unittest discover -s scripts` i `node scripts/test_client.js`.
+
