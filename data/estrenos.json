@@ -10,10 +10,14 @@
       "fecha": "2026-12-24",
       "imdb_id": "tt8962124",
       "notas": {
-        "tmdb": 7.5,
         "imdb": 6.8,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 7.5
+      },
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
       },
       "ratings_date": "2026-12-22"
     },
@@ -26,10 +30,14 @@
       "fecha": "2026-12-27",
       "imdb_id": "tt23664162",
       "notas": {
-        "tmdb": 6.7,
         "imdb": 6.7,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 6.7
+      },
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
       },
       "ratings_date": "2026-12-22"
     },
@@ -42,10 +50,14 @@
       "fecha": "2026-12-23",
       "imdb_id": "tt28306749",
       "notas": {
-        "tmdb": 8.2,
         "imdb": 5.9,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 8.2
+      },
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
       },
       "ratings_date": "2026-12-22"
     },
@@ -58,12 +70,56 @@
       "fecha": "2026-12-21",
       "imdb_id": "tt37960158",
       "notas": {
-        "tmdb": 5.3,
         "imdb": 6.4,
+        "rt": null,
+        "mc": null,
+        "tmdb": 5.3
+      },
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      },
+      "ratings_date": "2026-12-22"
+    },
+    {
+      "titulo": "Asesinatos en la montaña T2",
+      "plataforma": "Movistar Plus+",
+      "media": 5.7,
+      "tmdb_id": 84971,
+      "alta_catalogo": "2026-12-22",
+      "imdb_id": "tt9767164",
+      "temporada": 2,
+      "notas": {
+        "imdb": 6.2,
+        "rt": null,
+        "mc": null,
+        "tmdb": 5.143
+      },
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      },
+      "ratings_date": "2026-12-22"
+    },
+    {
+      "titulo": "Matlock T1",
+      "plataforma": "Netflix",
+      "media": 7.2,
+      "tmdb_id": 226174,
+      "alta_catalogo": "2026-12-23",
+      "imdb_id": "tt26591147",
+      "temporada": 1,
+      "notas": {
+        "tmdb": 6.843,
+        "imdb": 7.5,
         "rt": null,
         "mc": null
       },
-      "ratings_date": "2026-12-22"
+      "ratings_dates": {
+        "tmdb": "2026-12-23",
+        "omdb": "2026-12-23"
+      },
+      "ratings_date": "2026-12-23"
     }
   ],
   "cine": [
@@ -75,12 +131,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0083791",
       "notas": {
-        "tmdb": 7.166,
         "imdb": 7.1,
         "rt": 78.0,
-        "mc": 66.0
+        "mc": 66.0,
+        "tmdb": 7.166
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Incautos",
@@ -90,12 +150,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0382097",
       "notas": {
-        "tmdb": 6.2,
         "imdb": 6.7,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 6.2
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Pecker",
@@ -105,12 +169,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0126604",
       "notas": {
-        "tmdb": 6.1,
         "imdb": 6.4,
         "rt": 53.0,
-        "mc": 65.0
+        "mc": 65.0,
+        "tmdb": 6.1
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Hora punta II",
@@ -120,12 +188,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0266915",
       "notas": {
-        "tmdb": 6.781,
         "imdb": 6.7,
         "rt": 49.0,
-        "mc": 48.0
+        "mc": 48.0,
+        "tmdb": 6.781
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Hora punta",
@@ -135,12 +207,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0120812",
       "notas": {
-        "tmdb": 7.091,
         "imdb": 7.1,
         "rt": 64.0,
-        "mc": 61.0
+        "mc": 61.0,
+        "tmdb": 7.091
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "El diario de Noa",
@@ -150,12 +226,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0332280",
       "notas": {
-        "tmdb": 7.9,
         "imdb": 7.8,
         "rt": 54.0,
-        "mc": 53.0
+        "mc": 53.0,
+        "tmdb": 7.9
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Rambo III",
@@ -165,12 +245,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0095956",
       "notas": {
-        "tmdb": 6.202,
         "imdb": 5.8,
         "rt": 39.0,
-        "mc": 36.0
+        "mc": 36.0,
+        "tmdb": 6.202
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Rambo: Acorralado Parte II",
@@ -180,12 +264,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0089880",
       "notas": {
-        "tmdb": 6.674,
         "imdb": 6.5,
         "rt": 32.0,
-        "mc": 47.0
+        "mc": 47.0,
+        "tmdb": 6.674
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Acorralado",
@@ -195,12 +283,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt0083944",
       "notas": {
-        "tmdb": 7.524,
         "imdb": 7.7,
         "rt": 87.0,
-        "mc": 61.0
+        "mc": 61.0,
+        "tmdb": 7.524
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Yakari",
@@ -210,12 +302,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt11125636",
       "notas": {
-        "tmdb": 5.98,
         "imdb": 6.4,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 5.98
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "El inglés que cogió la maleta y se fue al fin del mundo",
@@ -225,12 +321,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt9410034",
       "notas": {
-        "tmdb": 6.538,
         "imdb": 6.6,
         "rt": 50.0,
-        "mc": 37.0
+        "mc": 37.0,
+        "tmdb": 6.538
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Albert",
@@ -240,12 +340,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt6254874",
       "notas": {
-        "tmdb": 6.9,
         "imdb": 6.2,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 6.9
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Henry Danger: La película",
@@ -255,12 +359,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt7787524",
       "notas": {
-        "tmdb": 7.553,
         "imdb": 4.8,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 7.553
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "El pasado",
@@ -270,12 +378,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt2404461",
       "notas": {
-        "tmdb": 7.243,
         "imdb": 7.7,
         "rt": 92.0,
-        "mc": 85.0
+        "mc": 85.0,
+        "tmdb": 7.243
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Vivir la tierra",
@@ -285,12 +397,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt31079597",
       "notas": {
-        "tmdb": 6.906,
         "imdb": 7.0,
         "rt": 100.0,
-        "mc": 75.0
+        "mc": 75.0,
+        "tmdb": 6.906
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Miraculous World: Las Aventuras de Ladybug en Londres, la carrera contra el tiempo",
@@ -300,12 +416,16 @@
       "alta_catalogo": "2026-12-22",
       "imdb_id": "tt13701202",
       "notas": {
-        "tmdb": 7.588,
         "imdb": 8.1,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 7.588
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "A ojos de otros",
@@ -315,12 +435,16 @@
       "alta_catalogo": "2026-12-21",
       "imdb_id": "tt34625288",
       "notas": {
-        "tmdb": 5.8,
         "imdb": null,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 5.8
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Otra reunión de acusados",
@@ -330,12 +454,16 @@
       "alta_catalogo": "2026-12-21",
       "imdb_id": "tt0031047",
       "notas": {
-        "tmdb": 7.2,
         "imdb": 7.3,
         "rt": 86.0,
-        "mc": 63.0
+        "mc": 63.0,
+        "tmdb": 7.2
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "El coleccionista de huesos",
@@ -345,12 +473,16 @@
       "alta_catalogo": "2026-12-21",
       "imdb_id": "tt0145681",
       "notas": {
-        "tmdb": 6.794,
         "imdb": 6.7,
         "rt": 33.0,
-        "mc": 45.0
+        "mc": 45.0,
+        "tmdb": 6.794
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Cold War",
@@ -360,12 +492,16 @@
       "alta_catalogo": "2026-12-21",
       "imdb_id": "tt6543652",
       "notas": {
-        "tmdb": 7.422,
         "imdb": 7.5,
         "rt": 92.0,
-        "mc": 90.0
+        "mc": 90.0,
+        "tmdb": 7.422
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Prometido el cielo",
@@ -375,12 +511,16 @@
       "alta_catalogo": "2026-12-21",
       "imdb_id": "tt33311007",
       "notas": {
-        "tmdb": 6.0,
         "imdb": 6.3,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 6.0
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     },
     {
       "titulo": "Operación Teherán",
@@ -390,12 +530,16 @@
       "alta_catalogo": "2026-12-21",
       "imdb_id": "tt9601292",
       "notas": {
-        "tmdb": 5.72,
         "imdb": null,
         "rt": null,
-        "mc": null
+        "mc": null,
+        "tmdb": 5.72
       },
-      "ratings_date": "2026-12-22"
+      "ratings_date": "2026-12-22",
+      "ratings_dates": {
+        "tmdb": "2026-12-22",
+        "omdb": "2026-12-22"
+      }
     }
   ],
   "streaming_status": "partial",
@@ -421,12 +565,16 @@
           "temporada": 3,
           "imdb_id": "tt26314987",
           "notas": {
-            "tmdb": 7.379,
             "imdb": 7.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.379
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Ley y orden: Unidad de Víctimas Especiales T20",
@@ -437,12 +585,16 @@
           "temporada": 20,
           "imdb_id": "tt0203259",
           "notas": {
-            "tmdb": 7.961,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.961
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Entre tierras T2",
@@ -453,12 +605,16 @@
           "temporada": 2,
           "imdb_id": "tt21994560",
           "notas": {
-            "tmdb": 7.2,
             "imdb": 6.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Schnick Schnack Pumuckl treibt Schabernack T1",
@@ -469,12 +625,16 @@
           "temporada": 1,
           "imdb_id": "tt41442832",
           "notas": {
-            "tmdb": null,
             "imdb": 3.3,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Galactic Defense Force T1",
@@ -485,12 +645,16 @@
           "temporada": 1,
           "imdb_id": "tt43750368",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Dystopia T1",
@@ -501,12 +665,16 @@
           "temporada": 1,
           "imdb_id": "tt4589246",
           "notas": {
-            "tmdb": 6.286,
             "imdb": 3.9,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.286
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T1",
@@ -517,12 +685,16 @@
           "temporada": 1,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T18",
@@ -533,12 +705,16 @@
           "temporada": 18,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T22",
@@ -549,12 +725,16 @@
           "temporada": 22,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T2",
@@ -565,12 +745,16 @@
           "temporada": 2,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T8",
@@ -581,12 +765,16 @@
           "temporada": 8,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T23",
@@ -597,12 +785,16 @@
           "temporada": 23,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T7",
@@ -613,12 +805,16 @@
           "temporada": 7,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T6",
@@ -629,12 +825,16 @@
           "temporada": 6,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "South Park T4",
@@ -645,12 +845,16 @@
           "temporada": 4,
           "imdb_id": "tt0121955",
           "notas": {
-            "tmdb": 8.332,
             "imdb": 8.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.332
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Ley y orden: Unidad de Víctimas Especiales T16",
@@ -661,12 +865,16 @@
           "temporada": 16,
           "imdb_id": "tt0203259",
           "notas": {
-            "tmdb": 7.961,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.961
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Hombres de Ley: Bass Reeves T1",
@@ -677,12 +885,16 @@
           "temporada": 1,
           "imdb_id": "tt15399640",
           "notas": {
-            "tmdb": 7.0,
             "imdb": 7.3,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Quiztopía T1",
@@ -693,12 +905,16 @@
           "temporada": 1,
           "imdb_id": "tt35609216",
           "notas": {
-            "tmdb": 5.3,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.3
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "9-1-1 T5",
@@ -709,12 +925,16 @@
           "temporada": 5,
           "imdb_id": "tt7235466",
           "notas": {
-            "tmdb": 8.2,
             "imdb": 7.8,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Enemigo Público T1",
@@ -725,12 +945,16 @@
           "temporada": 1,
           "imdb_id": "tt4706558",
           "notas": {
-            "tmdb": 6.9,
             "imdb": 7.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Enemigo Público T2",
@@ -741,12 +965,16 @@
           "temporada": 2,
           "imdb_id": "tt4706558",
           "notas": {
-            "tmdb": 6.9,
             "imdb": 7.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Vida T2",
@@ -757,12 +985,16 @@
           "temporada": 2,
           "imdb_id": "tt7725422",
           "notas": {
-            "tmdb": 6.4,
             "imdb": 7.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Vida T1",
@@ -773,12 +1005,16 @@
           "temporada": 1,
           "imdb_id": "tt7725422",
           "notas": {
-            "tmdb": 6.4,
             "imdb": 7.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Vida T3",
@@ -789,12 +1025,16 @@
           "temporada": 3,
           "imdb_id": "tt7725422",
           "notas": {
-            "tmdb": 6.4,
             "imdb": 7.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "KPop Demon Hunters Bonus Content T1",
@@ -805,12 +1045,16 @@
           "temporada": 1,
           "imdb_id": "tt50514651",
           "notas": {
-            "tmdb": 9.9,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 9.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "KPop Demon Hunters Bonus Content T2",
@@ -821,12 +1065,16 @@
           "temporada": 2,
           "imdb_id": "tt50514651",
           "notas": {
-            "tmdb": 9.9,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 9.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Volver a florecer T2",
@@ -837,12 +1085,16 @@
           "temporada": 2,
           "imdb_id": "tt35704111",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 6.3,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La jaula T2",
@@ -853,12 +1105,16 @@
           "temporada": 2,
           "imdb_id": "tt28288478",
           "notas": {
-            "tmdb": 6.565,
             "imdb": 6.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.565
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Tierra desacostumbrada T1",
@@ -869,12 +1125,16 @@
           "temporada": 1,
           "imdb_id": "tt36634761",
           "notas": {
-            "tmdb": 5.8,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Equalizer T1",
@@ -885,12 +1145,16 @@
           "temporada": 1,
           "imdb_id": "tt11242246",
           "notas": {
-            "tmdb": 7.193,
             "imdb": 5.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.193
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Call Me Bae T2",
@@ -901,12 +1165,16 @@
           "temporada": 2,
           "imdb_id": "tt21908964",
           "notas": {
-            "tmdb": 6.8,
             "imdb": 6.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El Ministerio del Tiempo T3",
@@ -917,12 +1185,16 @@
           "temporada": 3,
           "imdb_id": "tt4136774",
           "notas": {
-            "tmdb": 7.613,
             "imdb": 8.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.613
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El Ministerio del Tiempo T1",
@@ -933,12 +1205,16 @@
           "temporada": 1,
           "imdb_id": "tt4136774",
           "notas": {
-            "tmdb": 7.613,
             "imdb": 8.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.613
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El Ministerio del Tiempo T2",
@@ -949,12 +1225,16 @@
           "temporada": 2,
           "imdb_id": "tt4136774",
           "notas": {
-            "tmdb": 7.613,
             "imdb": 8.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.613
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La huella del crimen T2",
@@ -965,12 +1245,16 @@
           "temporada": 2,
           "imdb_id": "tt2897576",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 7.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La huella del crimen T1",
@@ -981,12 +1265,16 @@
           "temporada": 1,
           "imdb_id": "tt2897576",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 7.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La huella del crimen T3",
@@ -997,12 +1285,16 @@
           "temporada": 3,
           "imdb_id": "tt2897576",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 7.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El internado T3",
@@ -1013,12 +1305,16 @@
           "temporada": 3,
           "imdb_id": "tt1024810",
           "notas": {
-            "tmdb": 8.182,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.182
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El internado T6",
@@ -1029,12 +1325,16 @@
           "temporada": 6,
           "imdb_id": "tt1024810",
           "notas": {
-            "tmdb": 8.182,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.182
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El internado T4",
@@ -1045,12 +1345,16 @@
           "temporada": 4,
           "imdb_id": "tt1024810",
           "notas": {
-            "tmdb": 8.182,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.182
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El internado T2",
@@ -1061,12 +1365,16 @@
           "temporada": 2,
           "imdb_id": "tt1024810",
           "notas": {
-            "tmdb": 8.182,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.182
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El internado T5",
@@ -1077,12 +1385,16 @@
           "temporada": 5,
           "imdb_id": "tt1024810",
           "notas": {
-            "tmdb": 8.182,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.182
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El internado T1",
@@ -1093,12 +1405,16 @@
           "temporada": 1,
           "imdb_id": "tt1024810",
           "notas": {
-            "tmdb": 8.182,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.182
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El internado T7",
@@ -1109,12 +1425,16 @@
           "temporada": 7,
           "imdb_id": "tt1024810",
           "notas": {
-            "tmdb": 8.182,
             "imdb": 8.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.182
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Asesinatos en la montaña T1",
@@ -1125,12 +1445,16 @@
           "temporada": 1,
           "imdb_id": "tt9767164",
           "notas": {
-            "tmdb": 5.143,
             "imdb": 6.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.143
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "4 estrellas T1",
@@ -1141,12 +1465,16 @@
           "temporada": 1,
           "imdb_id": "tt26938291",
           "notas": {
-            "tmdb": 8.1,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "4 estrellas T2",
@@ -1157,12 +1485,16 @@
           "temporada": 2,
           "imdb_id": "tt26938291",
           "notas": {
-            "tmdb": 8.1,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "4 estrellas T3",
@@ -1173,12 +1505,16 @@
           "temporada": 3,
           "imdb_id": "tt26938291",
           "notas": {
-            "tmdb": 8.1,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "ENA. La reina Victoria Eugenia T1",
@@ -1189,12 +1525,16 @@
           "temporada": 1,
           "imdb_id": "tt29152827",
           "notas": {
-            "tmdb": 5.333,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.333
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Futurama T12",
@@ -1205,12 +1545,16 @@
           "temporada": 12,
           "imdb_id": "tt0149460",
           "notas": {
-            "tmdb": 8.36,
             "imdb": 8.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.36
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Tracker T1",
@@ -1221,12 +1565,16 @@
           "temporada": 1,
           "imdb_id": "tt13875494",
           "notas": {
-            "tmdb": 7.617,
             "imdb": 7.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.617
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Flemming T2",
@@ -1237,12 +1585,16 @@
           "temporada": 2,
           "imdb_id": "tt1482968",
           "notas": {
-            "tmdb": 5.0,
             "imdb": 7.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Bright Minds T7",
@@ -1253,12 +1605,16 @@
           "temporada": 7,
           "imdb_id": "tt11950864",
           "notas": {
-            "tmdb": 8.0,
             "imdb": 8.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Patricio es la estrella T6",
@@ -1269,21 +1625,57 @@
           "temporada": 6,
           "imdb_id": "tt12915960",
           "notas": {
-            "tmdb": 5.912,
             "imdb": 3.6,
+            "rt": null,
+            "mc": null,
+            "tmdb": 5.912
+          },
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
+        },
+        {
+          "titulo": "Blue Lights T4",
+          "plataforma": "Movistar Plus+",
+          "media": 7.9,
+          "tmdb_id": 218344,
+          "alta_catalogo": "2026-12-16",
+          "imdb_id": "tt14466018",
+          "temporada": 4,
+          "notas": {
+            "tmdb": 7.629,
+            "imdb": 8.2,
             "rt": null,
             "mc": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": "2026-12-23"
+          },
+          "ratings_date": "2026-12-23"
         }
       ],
       "cine": [
         {
           "titulo": "Ray Gunn",
           "plataforma": "Netflix",
-          "notas": {},
-          "media": null,
-          "alta_catalogo": "2026-12-18"
+          "notas": {
+            "tmdb": 7.86,
+            "imdb": 7.5,
+            "rt": 90.0,
+            "mc": 72.0
+          },
+          "media": 7.9,
+          "alta_catalogo": "2026-12-18",
+          "tmdb_id": 940009,
+          "imdb_id": "tt18270542",
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": "2026-12-23"
+          },
+          "ratings_date": "2026-12-23"
         },
         {
           "titulo": "La mujer sin nombre",
@@ -1293,12 +1685,16 @@
           "alta_catalogo": "2026-12-20",
           "imdb_id": "tt32298366",
           "notas": {
-            "tmdb": 7.3,
             "imdb": null,
             "rt": 73.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.3
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Marsupilami",
@@ -1308,12 +1704,16 @@
           "alta_catalogo": "2026-12-20",
           "imdb_id": "tt33029380",
           "notas": {
-            "tmdb": 6.376,
             "imdb": 6.3,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.376
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Mickey: Solo en casa",
@@ -1323,12 +1723,16 @@
           "alta_catalogo": "2026-12-20",
           "imdb_id": "tt43589736",
           "notas": {
-            "tmdb": 7.286,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.286
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Coolie No. 1",
@@ -1338,12 +1742,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt10280276",
           "notas": {
-            "tmdb": 4.987,
             "imdb": 4.2,
             "rt": 0.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.987
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La travesía",
@@ -1353,12 +1761,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt9348848",
           "notas": {
-            "tmdb": 6.194,
             "imdb": 6.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.194
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Greatest Cartoons of the Golden Era Vol. 3",
@@ -1368,12 +1780,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt31804487",
           "notas": {
-            "tmdb": 6.5,
             "imdb": 6.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "En la Olla",
@@ -1383,12 +1799,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt36116463",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Pedro Ruminot: vengan de a uno",
@@ -1398,12 +1818,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt34470180",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The 1975 'At Their Very Best' Live from Madison Square Garden",
@@ -1413,12 +1837,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt23709056",
           "notas": {
-            "tmdb": 7.0,
             "imdb": 9.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Alison Mandel: Sugarmami",
@@ -1428,12 +1856,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt35068289",
           "notas": {
-            "tmdb": null,
             "imdb": 5.3,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La confesión",
@@ -1443,12 +1875,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0065439",
           "notas": {
-            "tmdb": 7.315,
             "imdb": 7.8,
             "rt": 100.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.315
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Derecho a morir",
@@ -1458,12 +1894,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0093862",
           "notas": {
-            "tmdb": 7.8,
             "imdb": 6.9,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "En el filo de la duda",
@@ -1473,12 +1913,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0106273",
           "notas": {
-            "tmdb": 6.513,
             "imdb": 7.8,
             "rt": 100.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.513
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El pequeño Lord",
@@ -1488,12 +1932,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0081062",
           "notas": {
-            "tmdb": 7.3,
             "imdb": 7.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.3
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Dear God No!",
@@ -1503,12 +1951,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt1947998",
           "notas": {
-            "tmdb": 3.5,
             "imdb": 3.8,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 3.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Passages",
@@ -1518,12 +1970,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt16252698",
           "notas": {
-            "tmdb": 6.4,
             "imdb": 6.6,
             "rt": 94.0,
-            "mc": 80.0
+            "mc": 80.0,
+            "tmdb": 6.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Control",
@@ -1533,12 +1989,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0421082",
           "notas": {
-            "tmdb": 7.496,
             "imdb": 7.6,
             "rt": 88.0,
-            "mc": 78.0
+            "mc": 78.0,
+            "tmdb": 7.496
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Ikaw Lang Ang Mahal",
@@ -1548,12 +2008,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt20417536",
           "notas": {
-            "tmdb": 3.7,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 3.7
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Trouble with Declan",
@@ -1563,12 +2027,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt34965580",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Among Ravens",
@@ -1578,12 +2046,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt2328696",
           "notas": {
-            "tmdb": 4.8,
             "imdb": 4.5,
             "rt": 10.0,
-            "mc": 8.0
+            "mc": 8.0,
+            "tmdb": 4.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Chasing Butterflies",
@@ -1593,12 +2065,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0871857",
           "notas": {
-            "tmdb": 5.0,
             "imdb": 5.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Girl on the Pier",
@@ -1608,12 +2084,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0045817",
           "notas": {
-            "tmdb": 7.5,
             "imdb": 5.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "3 noches en el desierto",
@@ -1623,12 +2103,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt2123884",
           "notas": {
-            "tmdb": 4.8,
             "imdb": 4.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Carlos Monzón, el segundo juicio",
@@ -1638,12 +2122,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0112632",
           "notas": {
-            "tmdb": 6.4,
             "imdb": 5.0,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "2/11: Día de los Muertos",
@@ -1653,12 +2141,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt2191822",
           "notas": {
-            "tmdb": 3.6,
             "imdb": 4.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 3.6
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Jolsobi",
@@ -1668,12 +2160,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt12247290",
           "notas": {
-            "tmdb": 5.0,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Por amor a Rosana",
@@ -1683,12 +2179,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0120034",
           "notas": {
-            "tmdb": 6.631,
             "imdb": 7.1,
             "rt": 33.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.631
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Marianela & el cadáver",
@@ -1699,7 +2199,12 @@
           "imdb_id": "tt33037951",
           "notas": {
             "tmdb": null
-          }
+          },
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": ""
+          },
+          "ratings_date": "2026-12-23"
         },
         {
           "titulo": "The Boy",
@@ -1709,12 +2214,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt3882082",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 6.0,
             "rt": 31.0,
-            "mc": 42.0
+            "mc": 42.0,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Save The Mothers",
@@ -1724,12 +2233,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt17278368",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "ಮೃತ್ಯುದೇವತೆ",
@@ -1739,12 +2252,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt42804953",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Interludio",
@@ -1754,12 +2271,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt5476076",
           "notas": {
-            "tmdb": 5.0,
             "imdb": 6.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Chitrakut",
@@ -1769,12 +2290,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt7628180",
           "notas": {
-            "tmdb": null,
             "imdb": 7.3,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La Espada de Luz de Luna y el León de Jade",
@@ -1784,12 +2309,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0082771",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 5.8,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "கார்மேனி செல்வம்",
@@ -1799,12 +2328,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt38111710",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Another Day in America",
@@ -1814,12 +2347,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt27381447",
           "notas": {
-            "tmdb": 6.0,
             "imdb": null,
             "rt": 100.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Softness of Bodies",
@@ -1829,12 +2366,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt6924682",
           "notas": {
-            "tmdb": 5.1,
             "imdb": 5.2,
             "rt": 100.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Amor a fuego lento",
@@ -1844,12 +2385,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt32204763",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Para Kang Papa Mo",
@@ -1859,12 +2404,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt29489261",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Hékate",
@@ -1874,12 +2423,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt16731616",
           "notas": {
-            "tmdb": 3.0,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 3.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Danza macabra",
@@ -1889,12 +2442,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0101652",
           "notas": {
-            "tmdb": 4.2,
             "imdb": 4.0,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Lo mejor de mí",
@@ -1904,12 +2461,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt1972779",
           "notas": {
-            "tmdb": 7.479,
             "imdb": 6.7,
             "rt": 12.0,
-            "mc": 29.0
+            "mc": 29.0,
+            "tmdb": 7.479
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Miracle in Cell No. 7",
@@ -1919,12 +2480,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt10845262",
           "notas": {
-            "tmdb": 7.21,
             "imdb": 7.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.21
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La larga vida de los recuerdos",
@@ -1934,12 +2499,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt22807848",
           "notas": {
-            "tmdb": 2.0,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 2.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Tu Kaun Mein Khamkha",
@@ -1949,12 +2518,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt38127464",
           "notas": {
-            "tmdb": null,
             "imdb": 7.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Si hoy es martes, esto es Bélgica",
@@ -1964,12 +2537,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0064471",
           "notas": {
-            "tmdb": 5.855,
             "imdb": 6.2,
             "rt": 60.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.855
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Están todos bien",
@@ -1979,12 +2556,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0100681",
           "notas": {
-            "tmdb": 7.23,
             "imdb": 7.7,
             "rt": 67.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.23
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Three Urns",
@@ -1994,12 +2575,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt39385609",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Suburbios del alma",
@@ -2009,12 +2594,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt28282045",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 6.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Crack House",
@@ -2024,12 +2613,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0097119",
           "notas": {
-            "tmdb": 5.5,
             "imdb": 5.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Revirginized",
@@ -2039,12 +2632,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt15366222",
           "notas": {
-            "tmdb": 6.0,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Los Super Guardaespaldas",
@@ -2054,12 +2651,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0077541",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 5.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Darker Shades of Summer",
@@ -2069,12 +2670,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt19715962",
           "notas": {
-            "tmdb": 3.4,
             "imdb": 2.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 3.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Darker Shades of Elise",
@@ -2084,12 +2689,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt4208432",
           "notas": {
-            "tmdb": 3.8,
             "imdb": 3.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 3.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Soldado de fortuna",
@@ -2099,12 +2708,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt0126388",
           "notas": {
-            "tmdb": 5.851,
             "imdb": 5.5,
             "rt": 29.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.851
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Death of a Vlogger",
@@ -2114,12 +2727,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt8581840",
           "notas": {
-            "tmdb": 5.74,
             "imdb": 5.6,
             "rt": 100.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.74
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Jobs",
@@ -2129,12 +2746,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt2357129",
           "notas": {
-            "tmdb": 6.125,
             "imdb": 6.0,
             "rt": 27.0,
-            "mc": 44.0
+            "mc": 44.0,
+            "tmdb": 6.125
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Killer Rose",
@@ -2144,12 +2765,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt8514632",
           "notas": {
-            "tmdb": 3.0,
             "imdb": 2.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 3.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El protector (Homefront)",
@@ -2159,12 +2784,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt2312718",
           "notas": {
-            "tmdb": 6.938,
             "imdb": 6.5,
             "rt": 42.0,
-            "mc": 40.0
+            "mc": 40.0,
+            "tmdb": 6.938
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Lo siniestro",
@@ -2174,12 +2803,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt1245776",
           "notas": {
-            "tmdb": 4.3,
             "imdb": 6.0,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.3
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "65",
@@ -2189,12 +2822,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt12261776",
           "notas": {
-            "tmdb": 5.933,
             "imdb": 5.4,
             "rt": 35.0,
-            "mc": 40.0
+            "mc": 40.0,
+            "tmdb": 5.933
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Hangar rojo",
@@ -2204,12 +2841,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt37664358",
           "notas": {
-            "tmdb": 7.611,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.611
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Territorio salvaje",
@@ -2219,12 +2860,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt32321803",
           "notas": {
-            "tmdb": 6.354,
             "imdb": null,
             "rt": 50.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.354
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Una batalla tras otra",
@@ -2234,12 +2879,16 @@
           "alta_catalogo": "2026-12-19",
           "imdb_id": "tt30144839",
           "notas": {
-            "tmdb": 7.342,
             "imdb": 7.6,
             "rt": 94.0,
-            "mc": 95.0
+            "mc": 95.0,
+            "tmdb": 7.342
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "A fuego",
@@ -2249,12 +2898,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt38755416",
           "notas": {
-            "tmdb": 8.0,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Dune",
@@ -2264,12 +2917,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt1160419",
           "notas": {
-            "tmdb": 7.8,
             "imdb": 8.0,
             "rt": 83.0,
-            "mc": 74.0
+            "mc": 74.0,
+            "tmdb": 7.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Kung Fu Panda 2",
@@ -2279,12 +2936,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt1302011",
           "notas": {
-            "tmdb": 7.094,
             "imdb": 7.3,
             "rt": 82.0,
-            "mc": 67.0
+            "mc": 67.0,
+            "tmdb": 7.094
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Evangelion: 2.0 You Can (Not) Advance",
@@ -2294,12 +2955,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt0860906",
           "notas": {
-            "tmdb": 7.823,
             "imdb": 7.9,
             "rt": 82.0,
-            "mc": 46.0
+            "mc": 46.0,
+            "tmdb": 7.823
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Evangelion: 3.0 You Can (Not) Redo",
@@ -2309,23 +2974,32 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt0860907",
           "notas": {
-            "tmdb": 7.192,
             "imdb": 6.9,
             "rt": null,
-            "mc": 45.0
+            "mc": 45.0,
+            "tmdb": 7.192
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Felicidades",
           "plataforma": "Netflix",
-          "media": 5.1,
+          "media": 5.2,
           "tmdb_id": 1619544,
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt39379537",
           "notas": {
-            "tmdb": 5.1
-          }
+            "tmdb": 5.2
+          },
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": ""
+          },
+          "ratings_date": "2026-12-23"
         },
         {
           "titulo": "Evangelion: 3.0+1.01 Thrice Upon a Time",
@@ -2335,12 +3009,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt2458948",
           "notas": {
-            "tmdb": 8.214,
             "imdb": 8.0,
             "rt": 100.0,
-            "mc": 85.0
+            "mc": 85.0,
+            "tmdb": 8.214
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Evangelion: 1.0 You Are (Not) Alone",
@@ -2350,12 +3028,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt0923811",
           "notas": {
-            "tmdb": 7.593,
             "imdb": 7.5,
             "rt": 67.0,
-            "mc": 66.0
+            "mc": 66.0,
+            "tmdb": 7.593
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Kung Fu Panda",
@@ -2365,12 +3047,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt0441773",
           "notas": {
-            "tmdb": 7.349,
             "imdb": 7.6,
             "rt": 87.0,
-            "mc": 74.0
+            "mc": 74.0,
+            "tmdb": 7.349
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La cena de los idiotas",
@@ -2380,12 +3066,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt0427152",
           "notas": {
-            "tmdb": 5.722,
             "imdb": 5.9,
             "rt": 42.0,
-            "mc": 56.0
+            "mc": 56.0,
+            "tmdb": 5.722
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "20.000 especies de abejas",
@@ -2395,12 +3085,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt21113962",
           "notas": {
-            "tmdb": 7.089,
             "imdb": 7.0,
             "rt": 93.0,
-            "mc": 86.0
+            "mc": 86.0,
+            "tmdb": 7.089
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Cerrar los ojos",
@@ -2410,12 +3104,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt21284358",
           "notas": {
-            "tmdb": 7.011,
             "imdb": 7.2,
             "rt": 93.0,
-            "mc": 85.0
+            "mc": 85.0,
+            "tmdb": 7.011
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Echoes from the Midnight Mansion",
@@ -2426,7 +3124,12 @@
           "imdb_id": "tt37038718",
           "notas": {
             "tmdb": 0.5
-          }
+          },
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": ""
+          },
+          "ratings_date": "2026-12-23"
         },
         {
           "titulo": "As bestas",
@@ -2436,12 +3139,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt15006566",
           "notas": {
-            "tmdb": 7.483,
             "imdb": 7.5,
             "rt": 99.0,
-            "mc": 85.0
+            "mc": 85.0,
+            "tmdb": 7.483
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El fiscal",
@@ -2451,12 +3158,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt30024043",
           "notas": {
-            "tmdb": 7.082,
             "imdb": 6.5,
             "rt": 94.0,
-            "mc": 65.0
+            "mc": 65.0,
+            "tmdb": 7.082
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Show Me What You Got",
@@ -2466,12 +3177,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt8245404",
           "notas": {
-            "tmdb": 5.2,
             "imdb": 5.5,
             "rt": null,
-            "mc": 53.0
+            "mc": 53.0,
+            "tmdb": 5.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El ojo del tigre",
@@ -2481,12 +3196,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt0091027",
           "notas": {
-            "tmdb": 6.1,
             "imdb": 5.6,
             "rt": 20.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Love Steaks",
@@ -2496,12 +3215,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt2960270",
           "notas": {
-            "tmdb": 5.2,
             "imdb": 6.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "CODA: Los sonidos del silencio",
@@ -2511,12 +3234,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt10366460",
           "notas": {
-            "tmdb": 7.87,
             "imdb": 8.0,
             "rt": 94.0,
-            "mc": 72.0
+            "mc": 72.0,
+            "tmdb": 7.87
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Despierta la furia",
@@ -2526,12 +3253,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt11083552",
           "notas": {
-            "tmdb": 7.563,
             "imdb": 7.1,
             "rt": 68.0,
-            "mc": 57.0
+            "mc": 57.0,
+            "tmdb": 7.563
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Joker",
@@ -2541,12 +3272,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt7286456",
           "notas": {
-            "tmdb": 8.11,
             "imdb": 8.3,
             "rt": 68.0,
-            "mc": 59.0
+            "mc": 59.0,
+            "tmdb": 8.11
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Las aventuras de Tintín: El secreto del unicornio",
@@ -2556,12 +3291,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt0983193",
           "notas": {
-            "tmdb": 6.945,
             "imdb": 7.3,
             "rt": 75.0,
-            "mc": 68.0
+            "mc": 68.0,
+            "tmdb": 6.945
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Last Hail Mary",
@@ -2571,12 +3310,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt40483583",
           "notas": {
-            "tmdb": 2.0,
             "imdb": 2.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 2.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "En mar abierto",
@@ -2586,12 +3329,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt29516222",
           "notas": {
-            "tmdb": 7.314,
             "imdb": 5.4,
             "rt": 69.0,
-            "mc": 53.0
+            "mc": 53.0,
+            "tmdb": 7.314
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Kung Fu Panda 3",
@@ -2601,12 +3348,16 @@
           "alta_catalogo": "2026-12-18",
           "imdb_id": "tt2267968",
           "notas": {
-            "tmdb": 6.941,
             "imdb": 7.1,
             "rt": 87.0,
-            "mc": 66.0
+            "mc": 66.0,
+            "tmdb": 6.941
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Boost",
@@ -2616,12 +3367,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt3263096",
           "notas": {
-            "tmdb": 4.6,
             "imdb": 4.0,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.6
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Eco",
@@ -2631,12 +3386,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt39125171",
           "notas": {
-            "tmdb": 9.0,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 9.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "11-11-11",
@@ -2646,12 +3405,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1712159",
           "notas": {
-            "tmdb": 4.5,
             "imdb": 3.9,
             "rt": 8.0,
-            "mc": 26.0
+            "mc": 26.0,
+            "tmdb": 4.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La maniobra de la tortuga",
@@ -2661,12 +3424,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt6378536",
           "notas": {
-            "tmdb": 5.926,
             "imdb": 5.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.926
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Blancanieves (Mirror, Mirror)",
@@ -2676,12 +3443,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1667353",
           "notas": {
-            "tmdb": 5.9,
             "imdb": 5.6,
             "rt": 49.0,
-            "mc": 46.0
+            "mc": 46.0,
+            "tmdb": 5.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Magnolia",
@@ -2691,12 +3462,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0175880",
           "notas": {
-            "tmdb": 7.721,
             "imdb": 8.0,
             "rt": 82.0,
-            "mc": 78.0
+            "mc": 78.0,
+            "tmdb": 7.721
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Hotel Transilvania",
@@ -2706,12 +3481,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0837562",
           "notas": {
-            "tmdb": 6.976,
             "imdb": 7.1,
             "rt": 45.0,
-            "mc": 47.0
+            "mc": 47.0,
+            "tmdb": 6.976
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Hotel Transilvania 2",
@@ -2721,12 +3500,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt2510894",
           "notas": {
-            "tmdb": 6.768,
             "imdb": 6.6,
             "rt": 58.0,
-            "mc": 44.0
+            "mc": 44.0,
+            "tmdb": 6.768
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Power-Man: The High Flyer",
@@ -2736,12 +3519,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt19488556",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Madre",
@@ -2751,12 +3538,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt9234450",
           "notas": {
-            "tmdb": 6.748,
             "imdb": 6.6,
             "rt": 92.0,
-            "mc": 73.0
+            "mc": 73.0,
+            "tmdb": 6.748
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Town: Ciudad de ladrones",
@@ -2766,12 +3557,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0840361",
           "notas": {
-            "tmdb": 7.227,
             "imdb": 7.5,
             "rt": 92.0,
-            "mc": 74.0
+            "mc": 74.0,
+            "tmdb": 7.227
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Amigos",
@@ -2781,12 +3576,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt30505698",
           "notas": {
-            "tmdb": 6.407,
             "imdb": 6.6,
             "rt": 88.0,
-            "mc": 72.0
+            "mc": 72.0,
+            "tmdb": 6.407
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El crucero de los ladrones",
@@ -2796,8 +3595,13 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt38354266",
           "notas": {
-            "tmdb": 4.357
-          }
+            "tmdb": 4.4
+          },
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": ""
+          },
+          "ratings_date": "2026-12-23"
         },
         {
           "titulo": "Time Teens: The Beginning",
@@ -2807,12 +3611,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt3470676",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 6.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El diario de Noa",
@@ -2822,12 +3630,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0332280",
           "notas": {
-            "tmdb": 7.9,
             "imdb": 7.8,
             "rt": 54.0,
-            "mc": 53.0
+            "mc": 53.0,
+            "tmdb": 7.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Stranger Things: Fireplace",
@@ -2837,12 +3649,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt39075270",
           "notas": {
-            "tmdb": 8.624,
             "imdb": 5.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 8.624
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "유병재: B의 농담",
@@ -2852,12 +3668,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt8948740",
           "notas": {
-            "tmdb": 6.4,
             "imdb": 5.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Paddington: Aventura en la selva",
@@ -2867,12 +3687,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt5822536",
           "notas": {
-            "tmdb": 6.766,
             "imdb": 6.6,
             "rt": 93.0,
-            "mc": 65.0
+            "mc": 65.0,
+            "tmdb": 6.766
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El bosque de los suicidios",
@@ -2882,12 +3706,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt3387542",
           "notas": {
-            "tmdb": 5.235,
             "imdb": 4.8,
             "rt": 10.0,
-            "mc": 34.0
+            "mc": 34.0,
+            "tmdb": 5.235
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Shop at Sly Corner",
@@ -2897,12 +3725,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0265744",
           "notas": {
-            "tmdb": 9.0,
             "imdb": 7.0,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 9.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El azote",
@@ -2912,12 +3744,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt7679672",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 5.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La decisión (En nombre del amor)",
@@ -2927,12 +3763,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt3797868",
           "notas": {
-            "tmdb": 7.2,
             "imdb": 6.5,
             "rt": 11.0,
-            "mc": 26.0
+            "mc": 26.0,
+            "tmdb": 7.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Orgullo + Prejuicio + Zombis",
@@ -2942,12 +3782,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1374989",
           "notas": {
-            "tmdb": 6.169,
             "imdb": 5.8,
             "rt": 47.0,
-            "mc": 45.0
+            "mc": 45.0,
+            "tmdb": 6.169
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Acoso Implacable",
@@ -2957,12 +3801,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0089122",
           "notas": {
-            "tmdb": 5.746,
             "imdb": 5.9,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.746
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Domino: Battle of the Bones",
@@ -2972,12 +3820,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt10160896",
           "notas": {
-            "tmdb": 4.0,
             "imdb": 3.7,
             "rt": 57.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Taxi 3",
@@ -2987,12 +3839,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0295721",
           "notas": {
-            "tmdb": 5.779,
             "imdb": 5.8,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.779
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Taxi 2",
@@ -3002,12 +3858,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0183869",
           "notas": {
-            "tmdb": 6.302,
             "imdb": 6.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.302
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Taxi 4",
@@ -3017,12 +3877,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0804540",
           "notas": {
-            "tmdb": 5.605,
             "imdb": 5.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.605
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Un trabajo y una película",
@@ -3032,12 +3896,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt5552976",
           "notas": {
-            "tmdb": null,
             "imdb": 6.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Arbors",
@@ -3047,12 +3915,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt7143598",
           "notas": {
-            "tmdb": 5.7,
             "imdb": 4.2,
             "rt": 80.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.7
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Historias mínimas",
@@ -3062,12 +3934,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0291988",
           "notas": {
-            "tmdb": 7.278,
             "imdb": 7.4,
             "rt": 87.0,
-            "mc": 76.0
+            "mc": 76.0,
+            "tmdb": 7.278
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Utolér",
@@ -3077,12 +3953,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1560780",
           "notas": {
-            "tmdb": null,
             "imdb": 5.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Mad Max: Furia en la carretera",
@@ -3092,12 +3972,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1392190",
           "notas": {
-            "tmdb": 7.644,
             "imdb": 8.1,
             "rt": 97.0,
-            "mc": 90.0
+            "mc": 90.0,
+            "tmdb": 7.644
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Runner Runner",
@@ -3107,12 +3991,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt2364841",
           "notas": {
-            "tmdb": 5.63,
             "imdb": 5.6,
             "rt": 8.0,
-            "mc": 36.0
+            "mc": 36.0,
+            "tmdb": 5.63
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "¡Ay, mamá!",
@@ -3122,12 +4010,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt33538438",
           "notas": {
-            "tmdb": 6.375,
             "imdb": null,
             "rt": 77.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.375
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Viene y va",
@@ -3137,12 +4029,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt27672817",
           "notas": {
-            "tmdb": 7.367,
             "imdb": 6.0,
             "rt": 86.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.367
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La quinta ola",
@@ -3152,12 +4048,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt2304933",
           "notas": {
-            "tmdb": 5.95,
             "imdb": 5.2,
             "rt": 16.0,
-            "mc": 33.0
+            "mc": 33.0,
+            "tmdb": 5.95
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Academia de gladiadores: la película",
@@ -3167,12 +4067,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt42477950",
           "notas": {
-            "tmdb": 7.3,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.3
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Mis dobles, mi mujer y yo",
@@ -3182,12 +4086,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0117108",
           "notas": {
-            "tmdb": 5.8,
             "imdb": 6.2,
             "rt": 49.0,
-            "mc": 53.0
+            "mc": 53.0,
+            "tmdb": 5.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Barbarian",
@@ -3197,12 +4105,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt15791034",
           "notas": {
-            "tmdb": 6.886,
             "imdb": 7.0,
             "rt": 92.0,
-            "mc": 78.0
+            "mc": 78.0,
+            "tmdb": 6.886
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "U2 Touch Down",
@@ -3212,12 +4124,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt52571951",
           "notas": {
-            "tmdb": 4.8,
             "imdb": 7.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Hawaiian Gardens",
@@ -3227,12 +4143,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0256797",
           "notas": {
-            "tmdb": 3.0,
             "imdb": 4.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 3.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Salidos de cuentas",
@@ -3242,12 +4162,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1231583",
           "notas": {
-            "tmdb": 6.391,
             "imdb": 6.5,
             "rt": 39.0,
-            "mc": 51.0
+            "mc": 51.0,
+            "tmdb": 6.391
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Het einde van de reis",
@@ -3257,12 +4181,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0219663",
           "notas": {
-            "tmdb": 4.6,
             "imdb": 5.3,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.6
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Code Geass: Lelouch of the Rebellion I — Initiation",
@@ -3272,12 +4200,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt8100900",
           "notas": {
-            "tmdb": 7.1,
             "imdb": 7.3,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Colmillos del Bayou",
@@ -3287,12 +4219,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt29343289",
           "notas": {
-            "tmdb": 5.418,
             "imdb": 4.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.418
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Submission",
@@ -3302,12 +4238,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt2707810",
           "notas": {
-            "tmdb": 5.9,
             "imdb": 5.7,
             "rt": 51.0,
-            "mc": 52.0
+            "mc": 52.0,
+            "tmdb": 5.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Contra",
@@ -3317,12 +4257,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt10628092",
           "notas": {
-            "tmdb": 7.218,
             "imdb": 6.8,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.218
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La última carga",
@@ -3332,12 +4276,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0062790",
           "notas": {
-            "tmdb": 6.2,
             "imdb": 6.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Am Ende das Licht",
@@ -3347,12 +4295,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt32337765",
           "notas": {
-            "tmdb": 6.5,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El asesinato de Jesse James por el cobarde Robert Ford",
@@ -3362,12 +4314,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0443680",
           "notas": {
-            "tmdb": 7.073,
             "imdb": 7.5,
             "rt": 77.0,
-            "mc": 68.0
+            "mc": 68.0,
+            "tmdb": 7.073
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Los juicios de Nuremberg",
@@ -3377,12 +4333,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt24659372",
           "notas": {
-            "tmdb": 5.421,
             "imdb": 4.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.421
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Hermanos del viento",
@@ -3392,12 +4352,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt3532278",
           "notas": {
-            "tmdb": 7.1,
             "imdb": 6.8,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Operación: Huracán",
@@ -3407,12 +4371,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt5360952",
           "notas": {
-            "tmdb": 5.672,
             "imdb": 5.2,
             "rt": 47.0,
-            "mc": 35.0
+            "mc": 35.0,
+            "tmdb": 5.672
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Retribution",
@@ -3422,12 +4390,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt6906292",
           "notas": {
-            "tmdb": 6.47,
             "imdb": 5.4,
             "rt": 30.0,
-            "mc": 43.0
+            "mc": 43.0,
+            "tmdb": 6.47
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Saint-Exupéry",
@@ -3437,12 +4409,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt27156915",
           "notas": {
-            "tmdb": 5.157,
             "imdb": 5.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.157
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Alma, un sueño musical",
@@ -3452,12 +4428,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt37025858",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Point Break (Sin límites)",
@@ -3467,12 +4447,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt2058673",
           "notas": {
-            "tmdb": 5.947,
             "imdb": 5.3,
             "rt": 12.0,
-            "mc": 34.0
+            "mc": 34.0,
+            "tmdb": 5.947
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Holdout",
@@ -3482,12 +4466,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt49812485",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Unlikely Harmony",
@@ -3497,12 +4485,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt39715397",
           "notas": {
-            "tmdb": null,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Filtered",
@@ -3512,12 +4504,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt13535874",
           "notas": {
-            "tmdb": null,
             "imdb": 7.7,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Casa de sudor y lágrimas",
@@ -3527,12 +4523,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt6837282",
           "notas": {
-            "tmdb": 7.0,
             "imdb": 5.9,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Los pequeños amores",
@@ -3542,12 +4542,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt21223304",
           "notas": {
-            "tmdb": 6.4,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Matusalén",
@@ -3557,12 +4561,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt22085262",
           "notas": {
-            "tmdb": 6.292,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.292
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Kalebegiak",
@@ -3572,12 +4580,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt6056072",
           "notas": {
-            "tmdb": 7.0,
             "imdb": 6.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La estrella azul",
@@ -3587,12 +4599,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt11941694",
           "notas": {
-            "tmdb": 7.375,
             "imdb": 7.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.375
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Tierra firme",
@@ -3602,12 +4618,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt5981304",
           "notas": {
-            "tmdb": 5.1,
             "imdb": 6.3,
             "rt": 79.0,
-            "mc": 67.0
+            "mc": 67.0,
+            "tmdb": 5.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Mamífera",
@@ -3617,12 +4637,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt26699663",
           "notas": {
-            "tmdb": 6.2,
             "imdb": 6.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Chavalas",
@@ -3632,12 +4656,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt10835642",
           "notas": {
-            "tmdb": 5.9,
             "imdb": 5.9,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Cinco lobitos",
@@ -3647,12 +4675,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt14755038",
           "notas": {
-            "tmdb": 7.2,
             "imdb": 7.1,
             "rt": 100.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Sevillanas de Brooklyn",
@@ -3662,12 +4694,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt12300276",
           "notas": {
-            "tmdb": 5.7,
             "imdb": 5.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.7
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "No mires a los ojos",
@@ -3677,12 +4713,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt13867056",
           "notas": {
-            "tmdb": 6.478,
             "imdb": 6.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.478
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Cuerpo abierto",
@@ -3692,12 +4732,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt16025362",
           "notas": {
-            "tmdb": 4.7,
             "imdb": 4.9,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.7
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La hija",
@@ -3707,12 +4751,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt11270054",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 6.2,
             "rt": 100.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La llamada",
@@ -3722,12 +4770,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt5176252",
           "notas": {
-            "tmdb": 6.8,
             "imdb": 6.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Influencer",
@@ -3737,12 +4789,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt39398251",
           "notas": {
-            "tmdb": 2.0,
             "imdb": null,
             "rt": 96.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 2.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Acto de valor",
@@ -3752,12 +4808,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1591479",
           "notas": {
-            "tmdb": 6.545,
             "imdb": 6.4,
             "rt": 28.0,
-            "mc": 40.0
+            "mc": 40.0,
+            "tmdb": 6.545
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La ternura",
@@ -3767,12 +4827,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt12170898",
           "notas": {
-            "tmdb": 6.0,
             "imdb": 5.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Psiconautas, los niños olvidados",
@@ -3782,12 +4846,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt5004766",
           "notas": {
-            "tmdb": 7.4,
             "imdb": 7.2,
             "rt": 94.0,
-            "mc": 76.0
+            "mc": 76.0,
+            "tmdb": 7.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Cuban Fury",
@@ -3797,12 +4865,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt2390237",
           "notas": {
-            "tmdb": 6.1,
             "imdb": 6.2,
             "rt": 54.0,
-            "mc": 52.0
+            "mc": 52.0,
+            "tmdb": 6.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Navidad en Baltimore",
@@ -3812,12 +4884,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt35520290",
           "notas": {
-            "tmdb": 6.369,
             "imdb": 6.9,
             "rt": 93.0,
-            "mc": 75.0
+            "mc": 75.0,
+            "tmdb": 6.369
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Hidden Truths",
@@ -3827,12 +4903,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt33523379",
           "notas": {
-            "tmdb": 7.5,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Buscando a Coque",
@@ -3842,12 +4922,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt27331098",
           "notas": {
-            "tmdb": 4.9,
             "imdb": 5.4,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.9
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Una canción para Navidad",
@@ -3857,12 +4941,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt6658510",
           "notas": {
-            "tmdb": 6.1,
             "imdb": 5.9,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.1
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La llave de Shaolin",
@@ -3872,12 +4960,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0078253",
           "notas": {
-            "tmdb": 5.8,
             "imdb": 6.1,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 5.8
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Los chicos de al lado",
@@ -3887,12 +4979,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0090770",
           "notas": {
-            "tmdb": 6.2,
             "imdb": 6.4,
             "rt": null,
-            "mc": 66.0
+            "mc": 66.0,
+            "tmdb": 6.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Yo, Frankenstein",
@@ -3902,12 +4998,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1418377",
           "notas": {
-            "tmdb": 5.385,
             "imdb": 5.1,
             "rt": 5.0,
-            "mc": 30.0
+            "mc": 30.0,
+            "tmdb": 5.385
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Extinction",
@@ -3917,12 +5017,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt3467412",
           "notas": {
-            "tmdb": 6.35,
             "imdb": 5.8,
             "rt": 18.0,
-            "mc": 46.0
+            "mc": 46.0,
+            "tmdb": 6.35
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Destino: Titán",
@@ -3932,12 +5036,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt12616480",
           "notas": {
-            "tmdb": 6.072,
             "imdb": 5.7,
             "rt": 38.0,
-            "mc": 52.0
+            "mc": 52.0,
+            "tmdb": 6.072
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Cerdita",
@@ -3947,12 +5055,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt10399608",
           "notas": {
-            "tmdb": 6.542,
             "imdb": 6.1,
             "rt": 91.0,
-            "mc": 72.0
+            "mc": 72.0,
+            "tmdb": 6.542
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Dr. Rictus",
@@ -3962,12 +5074,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0104139",
           "notas": {
-            "tmdb": 5.54,
             "imdb": 5.3,
             "rt": 23.0,
-            "mc": 39.0
+            "mc": 39.0,
+            "tmdb": 5.54
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El cuervo",
@@ -3977,12 +5093,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1340094",
           "notas": {
-            "tmdb": 5.746,
             "imdb": 4.7,
             "rt": 87.0,
-            "mc": 30.0
+            "mc": 30.0,
+            "tmdb": 5.746
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Cove",
@@ -3992,12 +5112,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt12922082",
           "notas": {
-            "tmdb": 4.5,
             "imdb": 2.2,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Canvas",
@@ -4007,12 +5131,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt39773403",
           "notas": {
-            "tmdb": 4.0,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La Maldición de la Monja",
@@ -4022,12 +5150,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt6993174",
           "notas": {
-            "tmdb": 4.184,
             "imdb": 2.8,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.184
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Joe, el implacable",
@@ -4037,12 +5169,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0061587",
           "notas": {
-            "tmdb": 6.212,
             "imdb": 6.3,
             "rt": null,
-            "mc": 32.0
+            "mc": 32.0,
+            "tmdb": 6.212
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El bibliotecario: En busca de la lanza perdida",
@@ -4052,12 +5188,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0412915",
           "notas": {
-            "tmdb": 6.3,
             "imdb": 6.2,
             "rt": 60.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.3
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Abajo el amor",
@@ -4067,12 +5207,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0309530",
           "notas": {
-            "tmdb": 6.138,
             "imdb": 6.3,
             "rt": 59.0,
-            "mc": 52.0
+            "mc": 52.0,
+            "tmdb": 6.138
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Llenos de gracia",
@@ -4082,12 +5226,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt15341168",
           "notas": {
-            "tmdb": 6.536,
             "imdb": 6.6,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.536
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Gold, la gran estafa",
@@ -4097,12 +5245,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt1800302",
           "notas": {
-            "tmdb": 6.645,
             "imdb": 6.7,
             "rt": 41.0,
-            "mc": 49.0
+            "mc": 49.0,
+            "tmdb": 6.645
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Breed",
@@ -4112,12 +5264,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt10731688",
           "notas": {
-            "tmdb": null,
             "imdb": 6.8,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Senderos de gloria",
@@ -4127,12 +5283,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0050825",
           "notas": {
-            "tmdb": 8.257,
             "imdb": 8.4,
             "rt": 96.0,
-            "mc": 90.0
+            "mc": 90.0,
+            "tmdb": 8.257
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La casa del río",
@@ -4142,12 +5302,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt3863632",
           "notas": {
-            "tmdb": 6.3,
             "imdb": 6.5,
             "rt": 77.0,
-            "mc": 55.0
+            "mc": 55.0,
+            "tmdb": 6.3
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Los amigos de Peter",
@@ -4157,12 +5321,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0105130",
           "notas": {
-            "tmdb": 6.615,
             "imdb": 7.0,
             "rt": 65.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.615
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "La trampa",
@@ -4172,12 +5340,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0137494",
           "notas": {
-            "tmdb": 6.238,
             "imdb": 6.3,
             "rt": 41.0,
-            "mc": 54.0
+            "mc": 54.0,
+            "tmdb": 6.238
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Annie Hall",
@@ -4187,12 +5359,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0075686",
           "notas": {
-            "tmdb": 7.7,
             "imdb": 7.9,
             "rt": 97.0,
-            "mc": 92.0
+            "mc": 92.0,
+            "tmdb": 7.7
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "போர்",
@@ -4202,12 +5378,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt27116149",
           "notas": {
-            "tmdb": 4.0,
             "imdb": 5.0,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.0
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "007 al servicio secreto de su Majestad",
@@ -4217,12 +5397,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0064757",
           "notas": {
-            "tmdb": 6.554,
             "imdb": 6.7,
             "rt": 80.0,
-            "mc": 61.0
+            "mc": 61.0,
+            "tmdb": 6.554
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Operación Trueno",
@@ -4232,12 +5416,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0059800",
           "notas": {
-            "tmdb": 6.671,
             "imdb": 6.9,
             "rt": 83.0,
-            "mc": 64.0
+            "mc": 64.0,
+            "tmdb": 6.671
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Rocky II",
@@ -4247,12 +5435,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0079817",
           "notas": {
-            "tmdb": 7.298,
             "imdb": 7.3,
             "rt": 70.0,
-            "mc": 61.0
+            "mc": 61.0,
+            "tmdb": 7.298
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Joker: Folie à Deux",
@@ -4262,12 +5454,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt11315808",
           "notas": {
-            "tmdb": 5.404,
             "imdb": 5.2,
             "rt": 31.0,
-            "mc": 46.0
+            "mc": 46.0,
+            "tmdb": 5.404
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Non-Stop (Sin escalas)",
@@ -4277,12 +5473,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt2024469",
           "notas": {
-            "tmdb": 6.814,
             "imdb": 6.9,
             "rt": 62.0,
-            "mc": 56.0
+            "mc": 56.0,
+            "tmdb": 6.814
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Transsiberian",
@@ -4292,12 +5492,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0800241",
           "notas": {
-            "tmdb": 6.382,
             "imdb": 6.6,
             "rt": 91.0,
-            "mc": 72.0
+            "mc": 72.0,
+            "tmdb": 6.382
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "No es país para viejos",
@@ -4307,12 +5511,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt0477348",
           "notas": {
-            "tmdb": 7.952,
             "imdb": 8.2,
             "rt": 93.0,
-            "mc": 92.0
+            "mc": 92.0,
+            "tmdb": 7.952
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Un equipo de campeones",
@@ -4322,8 +5530,13 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt39385923",
           "notas": {
-            "tmdb": 7.022
-          }
+            "tmdb": 7.02
+          },
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": ""
+          },
+          "ratings_date": "2026-12-23"
         },
         {
           "titulo": "Otras vacaciones desastrosas",
@@ -4333,12 +5546,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt45862036",
           "notas": {
-            "tmdb": 7.7,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.7
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Misión: Imposible - Sentencia final",
@@ -4348,12 +5565,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt9603208",
           "notas": {
-            "tmdb": 7.2,
             "imdb": 7.1,
             "rt": 80.0,
-            "mc": 67.0
+            "mc": 67.0,
+            "tmdb": 7.2
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Dulce Destino",
@@ -4363,12 +5584,16 @@
           "alta_catalogo": "2026-12-17",
           "imdb_id": "tt38884617",
           "notas": {
-            "tmdb": 7.849,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 7.849
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Dentro del laberinto",
@@ -4378,12 +5603,16 @@
           "alta_catalogo": "2026-12-16",
           "imdb_id": "tt0091369",
           "notas": {
-            "tmdb": 7.3,
             "imdb": 7.3,
             "rt": 63.0,
-            "mc": 50.0
+            "mc": 50.0,
+            "tmdb": 7.3
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Alguien voló sobre el nido del cuco",
@@ -4393,12 +5622,16 @@
           "alta_catalogo": "2026-12-16",
           "imdb_id": "tt0073486",
           "notas": {
-            "tmdb": 8.401,
             "imdb": 8.6,
             "rt": 92.0,
-            "mc": 84.0
+            "mc": 84.0,
+            "tmdb": 8.401
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "The Informer",
@@ -4408,12 +5641,16 @@
           "alta_catalogo": "2026-12-16",
           "imdb_id": "tt1833116",
           "notas": {
-            "tmdb": 6.534,
             "imdb": 6.6,
             "rt": 63.0,
-            "mc": 61.0
+            "mc": 61.0,
+            "tmdb": 6.534
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "California Schemin'",
@@ -4423,12 +5660,16 @@
           "alta_catalogo": "2026-12-16",
           "imdb_id": "tt29549490",
           "notas": {
-            "tmdb": 6.154,
             "imdb": 6.6,
             "rt": 91.0,
-            "mc": 63.0
+            "mc": 63.0,
+            "tmdb": 6.154
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El diario de Greg en Navidad: Volando voy",
@@ -4438,12 +5679,16 @@
           "alta_catalogo": "2026-12-16",
           "imdb_id": "tt48503221",
           "notas": {
-            "tmdb": 6.4,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.4
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Ghost Rider: Espíritu de venganza",
@@ -4453,12 +5698,16 @@
           "alta_catalogo": "2026-12-15",
           "imdb_id": "tt1071875",
           "notas": {
-            "tmdb": 5.018,
             "imdb": 4.4,
             "rt": 18.0,
-            "mc": 34.0
+            "mc": 34.0,
+            "tmdb": 5.018
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Una casa de locos en Navidad: ¿has sido bueno?",
@@ -4468,12 +5717,16 @@
           "alta_catalogo": "2026-12-15",
           "imdb_id": "tt38721186",
           "notas": {
-            "tmdb": 6.667,
             "imdb": 6.5,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.667
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Sugar",
@@ -4483,12 +5736,16 @@
           "alta_catalogo": "2026-12-15",
           "imdb_id": "tt34738129",
           "notas": {
-            "tmdb": 4.5,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 4.5
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Cartas de amor de mi abuela",
@@ -4498,12 +5755,16 @@
           "alta_catalogo": "2026-12-15",
           "imdb_id": "tt41791573",
           "notas": {
-            "tmdb": 8.596,
             "imdb": 8.2,
             "rt": 91.0,
-            "mc": 70.0
+            "mc": 70.0,
+            "tmdb": 8.596
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Ultra Todo",
@@ -4514,7 +5775,12 @@
           "imdb_id": "tt37660491",
           "notas": {
             "tmdb": null
-          }
+          },
+          "ratings_dates": {
+            "tmdb": "2026-12-23",
+            "omdb": ""
+          },
+          "ratings_date": "2026-12-23"
         },
         {
           "titulo": "Malecón",
@@ -4524,12 +5790,16 @@
           "alta_catalogo": "2026-12-15",
           "imdb_id": "tt15559794",
           "notas": {
-            "tmdb": null,
             "imdb": 8.9,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": null
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Ahora o nunca",
@@ -4539,12 +5809,16 @@
           "alta_catalogo": "2026-12-15",
           "imdb_id": "tt0825232",
           "notas": {
-            "tmdb": 7.198,
             "imdb": 7.3,
             "rt": 40.0,
-            "mc": 42.0
+            "mc": 42.0,
+            "tmdb": 7.198
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Flipped",
@@ -4554,12 +5828,16 @@
           "alta_catalogo": "2026-12-15",
           "imdb_id": "tt0817177",
           "notas": {
-            "tmdb": 8.016,
             "imdb": 7.6,
             "rt": 53.0,
-            "mc": 45.0
+            "mc": 45.0,
+            "tmdb": 8.016
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Cortocircuito 2",
@@ -4569,12 +5847,16 @@
           "alta_catalogo": "2026-12-15",
           "imdb_id": "tt0096101",
           "notas": {
-            "tmdb": 6.242,
             "imdb": 5.8,
             "rt": 43.0,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.242
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Invictus",
@@ -4584,12 +5866,16 @@
           "alta_catalogo": "2026-12-14",
           "imdb_id": "tt1057500",
           "notas": {
-            "tmdb": 7.181,
             "imdb": 7.3,
             "rt": 76.0,
-            "mc": 74.0
+            "mc": 74.0,
+            "tmdb": 7.181
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El último hombre... vivo",
@@ -4599,12 +5885,16 @@
           "alta_catalogo": "2026-12-14",
           "imdb_id": "tt0067525",
           "notas": {
-            "tmdb": 6.168,
             "imdb": 6.4,
             "rt": 63.0,
-            "mc": 56.0
+            "mc": 56.0,
+            "tmdb": 6.168
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "El demonio vestido de azul",
@@ -4614,12 +5904,16 @@
           "alta_catalogo": "2026-12-14",
           "imdb_id": "tt0112857",
           "notas": {
-            "tmdb": 6.445,
             "imdb": 6.8,
             "rt": 92.0,
-            "mc": 78.0
+            "mc": 78.0,
+            "tmdb": 6.445
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Asesinato en la 3ª planta",
@@ -4629,12 +5923,16 @@
           "alta_catalogo": "2026-12-14",
           "imdb_id": "tt38814447",
           "notas": {
-            "tmdb": 6.482,
             "imdb": null,
             "rt": null,
-            "mc": null
+            "mc": null,
+            "tmdb": 6.482
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         },
         {
           "titulo": "Mississippi Masala",
@@ -4644,14 +5942,19 @@
           "alta_catalogo": "2026-12-14",
           "imdb_id": "tt0102456",
           "notas": {
-            "tmdb": 6.398,
             "imdb": 6.8,
             "rt": 92.0,
-            "mc": 78.0
+            "mc": 78.0,
+            "tmdb": 6.398
           },
-          "ratings_date": "2026-12-22"
+          "ratings_date": "2026-12-22",
+          "ratings_dates": {
+            "tmdb": "2026-12-22",
+            "omdb": "2026-12-22"
+          }
         }
       ]
     }
-  ]
+  ],
+  "ratings_status": "partial"
 }
