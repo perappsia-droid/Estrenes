@@ -120,6 +120,9 @@
           <button data-platform="Prime Video" class="plat-btn px-2.5 py-1 rounded-full text-[11px] font-semibold border transition">Prime Video</button>
         </div>
 
+        <label class="inline-flex items-center gap-1.5 text-[11px] text-slate-300 whitespace-nowrap">
+          <input id="showExcluded" type="checkbox" class="accent-amber-400" /> Mostrar infantiles
+        </label>
         <!-- Búsqueda, Solo con nota y Restaurar -->
         <div class="flex items-center gap-2 w-full sm:w-auto">
           <button id="btnOnlyRated" class="whitespace-nowrap px-2.5 py-1 rounded-lg text-[11px] font-semibold border border-cinema-border bg-cinema-card text-slate-300 hover:border-amber-500/60 transition flex items-center gap-1.5">
@@ -379,6 +382,7 @@
       tab: 'semana',
       platform: 'Todas',
       onlyRated: false,
+      showExcluded: false,
       search: '',
       editingId: null
     };
@@ -613,9 +617,22 @@
       }
     }
 
+    // Exclusions are reversible: only display changes, never local or catalogue records.
+    const CHILD_IDS = {
+      cine: new Set(['670497','1147416','1715686','926670','1478406']),
+      serie: new Set(['318632','126824'])
+    };
+    function isChildTitle(item) {
+      if (item.tmdbId && CHILD_IDS[item.type]?.has(String(item.tmdbId))) return true;
+      const title = item.title.normalize('NFKC').toLocaleLowerCase('es').trim();
+      // Apply to future instalments of explicitly child-targeted franchises as well.
+      return /^(pocoy[oó]|peppa pig|la patrulla canina|paw patrol|percy jackson y los dioses del olimpo|patricio es la estrella|miraculous world|schnick schnack pumuckl|una casa de locos)(?:$|[\s:–—-])/u.test(title);
+    }
+
     function filterItems(list) {
       const q = state.search.trim().toLowerCase();
       return list.filter(item => {
+        if (!state.showExcluded && isChildTitle(item)) return false;
         if (state.platform !== 'Todas' && item.platform !== state.platform) return false;
         if (state.onlyRated && computeAverage(item) === null) return false;
         if (q) {
@@ -733,7 +750,7 @@
         { label: 'Total Cine', value: totalMovies, accent: 'text-emerald-300', border: 'border-emerald-500/30' },
         ...PLATFORMS.map(p => ({
           label: p,
-          value: state.data.filter(i => i.platform === p).length,
+          value: filteredAll.filter(i => i.platform === p).length,
           accent: PLATFORM_STYLES[p].badge.split(' ')[1],
           border: 'border-cinema-border'
         }))
@@ -795,7 +812,7 @@
       const plats = state.platform === 'Todas' ? PLATFORMS : [state.platform];
       platRankEl.innerHTML = plats.map(plat => {
         const st = PLATFORM_STYLES[plat];
-        const topPlat = state.data
+        const topPlat = filteredAll
           .filter(i => i.platform === plat)
           .map(item => ({ item, avg: computeAverage(item) }))
           .filter(x => x.avg !== null)
@@ -919,6 +936,10 @@
       });
     });
 
+    document.getElementById('showExcluded').addEventListener('change', e => {
+      state.showExcluded = e.target.checked;
+      render();
+    });
     document.getElementById('btnOnlyRated').addEventListener('click', () => {
       state.onlyRated = !state.onlyRated;
       render();

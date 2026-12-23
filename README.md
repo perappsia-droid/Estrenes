@@ -10,3 +10,5 @@ Les altes es dedupliquen per plataforma, identificador TMDB i temporada; el tít
 Proves locals sense claus, des de l'arrel del repositori: `python -m unittest discover -s scripts` i `node scripts/test_client.js`.
 
 
+
+Les notes disponibles no es reemplacen per valors buits si el proveïdor deixa de retornar una puntuació; un canvi real d'identificador IMDb continua invalidant les notes de l'identificador anterior. OMDb reintenta una sola vegada errors transitoris de connexió o servidor, no els límits de quota. L'interruptor «Mostrar infantiles» fa reversible l'exclusió de títols i franquícies clarament infantils del llistat i del rànquing, sense esborrar puntuacions ni comentaris. No exclou tota l'animació ni el cinema familiar.

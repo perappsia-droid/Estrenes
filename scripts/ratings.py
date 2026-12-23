@@ -3,6 +3,8 @@ import datetime
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from http.client import HTTPException
@@ -23,8 +25,19 @@ def imdb_id(value):
 
 def omdb(ident, key):
     query = urllib.parse.urlencode({"i": ident, "apikey": key})
-    with urllib.request.urlopen("https://www.omdbapi.com/?" + query, timeout=10) as response:
-        data = json.load(response)
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen("https://www.omdbapi.com/?" + query, timeout=10) as response:
+                data = json.load(response)
+            break
+        except urllib.error.HTTPError as error:
+            # Do not retry quota or authorization failures.
+            if error.code not in {500, 502, 503, 504} or attempt == 1:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 1:
+                raise
+        time.sleep(1)
     if data.get("Response") != "True" or data.get("imdbID") != ident:
         raise ValueError("OMDb unavailable")
     ratings = {r["Source"]: r["Value"] for r in data.get("Ratings") or []}
@@ -99,7 +112,9 @@ def enrich(snapshots, previous):
                             notes.pop(field, None)
                         dates["omdb"] = ""
                         info["imdb_id"] = ident
-                    notes["tmdb"] = score(detail.get("vote_average"), 10) if detail.get("vote_count") else None
+                    value = score(detail.get("vote_average"), 10) if detail.get("vote_count") else None
+                    if value is not None or "tmdb" not in notes:
+                        notes["tmdb"] = value
                     dates["tmdb"] = today.isoformat()
                 except ERRORS:
                     failures += 1
@@ -118,7 +133,10 @@ def enrich(snapshots, previous):
                         if external[ident] is None:
                             failures += 1
                         else:
-                            notes.update(external[ident])
+                            # A temporarily absent score is not a correction.
+                            for field, value in external[ident].items():
+                                if value is not None or field not in notes:
+                                    notes[field] = value
                             dates["omdb"] = today.isoformat()
                     except ERRORS:
                         failures += 1

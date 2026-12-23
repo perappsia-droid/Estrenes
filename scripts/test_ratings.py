@@ -60,3 +60,22 @@ class RatingsTest(unittest.TestCase):
         self.assertEqual(row["ratings_dates"]["omdb"], "")
 
 
+
+    @patch.dict(os.environ, OMDB_API_KEY="test")
+    @patch("ratings.omdb", return_value={"imdb": None, "rt": 0, "mc": None})
+    @patch("ratings.fetch_json", return_value={"imdb_id": "tt1234567", "vote_count": 0})
+    def test_absence_does_not_replace_previous_values(self, fetch, lookup):
+        row = {"tmdb_id": 1, "imdb_id": "tt1234567", "notas": {"imdb": 8, "rt": 90, "mc": 72, "tmdb": 6}}
+        snapshots = [{"series": [], "cine": [row]}]
+        enrich(snapshots, [])
+        self.assertEqual(row["notas"], {"imdb": 8, "rt": 0, "mc": 72, "tmdb": 6})
+        self.assertEqual(row["media"], 5.3)
+
+    @patch("ratings.time.sleep")
+    @patch("ratings.urllib.request.urlopen")
+    def test_transient_omdb_retry(self, request, sleep):
+        request.side_effect = [TimeoutError(), io.BytesIO(json.dumps({
+            "Response": "True", "imdbID": "tt1234567", "imdbRating": "8.0"
+        }).encode())]
+        self.assertEqual(omdb("tt1234567", "test")["imdb"], 8)
+        self.assertEqual(request.call_count, 2)

@@ -53,3 +53,17 @@ vm.runInContext('let catalogueWeek = "";\n' +
   assert.match(statusLabel.textContent,/Catálogo:/);
   console.log('Client: deployed catalogue preferred, raw fallback and personal notes verified');
 })().catch(error=>{console.error(error);process.exitCode=1;});
+
+vm.runInContext(html.slice(html.indexOf("    const CHILD_IDS"), html.indexOf("    function renderPlatformGroup")) + '\nthis.filter = filterItems;',sandbox);
+Object.assign(sandbox.state,{platform:'Todas', onlyRated:false, search:'', showExcluded:false});
+const examples = [
+  {type:'cine',title:'Yakari',tmdbId:'670497',platform:'Movistar Plus+',note:'Personal'},
+  {type:'cine',title:'Kung Fu Panda',tmdbId:'9502',platform:'Netflix'},
+  {type:'serie',title:'Pocoyó T2',platform:'Netflix'},
+  {type:'serie',title:'Futurama T12',platform:'Disney+'}
+];
+assert.equal(sandbox.filter(examples).length,2);
+assert.equal(examples[0].note,'Personal');
+sandbox.state.showExcluded = true;
+assert.equal(sandbox.filter(examples).length,4);
+console.log('Client: child-targeted titles hidden reversibly; animation retained');
